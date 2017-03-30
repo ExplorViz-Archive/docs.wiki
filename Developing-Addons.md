@@ -2,21 +2,20 @@ In order to create an addon run `ember addon <addon-name>`. Place your content (
 
 ## Developing Rules
 Pass _AuthenticatedRouteMixin_ to every route you add. This way users have to login in order to access your route. It should look like this: 
-`import Ember from 'ember';
+```javascript
+import Ember from 'ember';
 import AuthenticatedRouteMixin from 'ember-simple-auth/mixins/authenticated-route-mixin';
-
 export default Ember.Route.extend(AuthenticatedRouteMixin, {
 //Place your code here.
 });
-`
+```
 In the next step you will make your addon's routes accessible to the application.
 Add the addon routes to the application's router.js and add labels for the buttons in the navigation menu. Create an instance-initializer with `ember g instance-initializer <addon-name>`. It should look like this:
-`import Ember from 'ember';
 
+import Ember from 'ember';
 export function initialize(applicationInstance) {
 let router = applicationInstance.__container__.lookupFactory('router:main');
 let app = applicationInstance.lookup('route:application');
-
 navbarService: Ember.inject.service('navbar'),
 
 //Add label for a button in the application's navigation menu.
