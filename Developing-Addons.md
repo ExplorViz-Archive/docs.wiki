@@ -5,15 +5,19 @@ Pass _AuthenticatedRouteMixin_ to every route you add. This way users have to lo
 ```javascript
 import Ember from 'ember';
 import AuthenticatedRouteMixin from 'ember-simple-auth/mixins/authenticated-route-mixin';
+
 export default Ember.Route.extend(AuthenticatedRouteMixin, {
-//Place your code here.
+      //Place your code here.
 });
 ```
 In the next step you will make your addon's routes accessible to the application.
 Add the addon routes to the application's router.js and add labels for the buttons in the navigation menu. Create an instance-initializer with `ember g instance-initializer <addon-name>`. It should look like this:
 
+```javascript
 import Ember from 'ember';
+
 export function initialize(applicationInstance) {
+
 let router = applicationInstance.__container__.lookupFactory('router:main');
 let app = applicationInstance.lookup('route:application');
 navbarService: Ember.inject.service('navbar'),
@@ -31,7 +35,8 @@ app.get('navbarService').navbarLabels.addObject('<route-name>');
 export default {
   name: '<instance-initializer-name>',
   initialize
-};`
+};
+```
 
 ## Install Addon
 Run `ember install <git-URL>`. 
