@@ -1,4 +1,4 @@
-In order to create an addon run `ember addon <addon-name>`. Place your content (routes, templates, components,..) in the subdirectory addon/. This is the addon's namespace. Everything you will generate in addon/ will be exported in app/ automatically and thus is merged with the application's namespace. Normally you do not have to change anything in app/.
+In order to create an addon run `ember addon <addon-name>`. Place your content (routes, templates, components,..) in the subdirectory **addon/**. This is the addon's namespace. Everything you will generate in **addon/** will be exported in **app/** automatically and thus is merged with the application's namespace. Normally you do not have to change anything in **app/**.
 
 ## Developing Rules
 Pass _AuthenticatedRouteMixin_ to every route you add. This way users have to login in order to access your route. It should look like this: 
