@@ -22,7 +22,7 @@ export function initialize(applicationInstance) {
 
 let router = applicationInstance.__container__.lookupFactory('router:main');
 let app = applicationInstance.lookup('route:application');
-navbarService: Ember.inject.service('navbar'),
+navbarService: Ember.inject.service('navbar-labels'),
 
 //Add label for a button in the application's navigation menu.
 app.get('navbarService').navbarLabels.addObject('<route-name>');
