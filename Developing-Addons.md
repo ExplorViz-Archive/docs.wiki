@@ -42,7 +42,7 @@ export default {
 If you want to test your addon against the application without installing it all the time, use `npm link` to link your addon to the application locally.
 
 ## Install Addon
-Run `ember install <git-URL>`. Changes in your addon require new installation.
+Run `ember install <git-URL>`. Changes in your addon require `ember init`.
 
 ## Remove Addon
 Remove the addon from application's package.json. Then run `npm prune`.
