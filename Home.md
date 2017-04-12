@@ -77,7 +77,7 @@ The following subparagraphs describe how to monitor a java application in two di
 
     _-javaagent:C\Programme\Apache" "Software" "Foundation\Tomcat" „8.5\lib\explorviz-monitoring.jar_
 
-![eclipse](https://github.com/ExplorViz/Docs/blob/master/images/eclpise.png)
+![eclipse](https://github.com/ExplorViz/Docs/blob/master/images/eclipse.png)
 
 3. Run the main class with the new configuration.
 4. Start your Chrome Browser and navigate to [http://127.0.0.1:8080](http://127.0.0.1:8080).
