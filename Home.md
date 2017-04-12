@@ -1,7 +1,5 @@
 Welcome to the Docs wiki!
 
-Welcome to the Docs wiki!
-
 The following sections describe how to create the necessary preconditions for ExplorViz as well as how to install and configure it. The first section describes the general procedure how to get started with ExplorViz. The second section offers more detailed information how to get started with ExplorViz as a developer. The last section is intended for the users and therefore more detailed.
 
 # General procedure:
