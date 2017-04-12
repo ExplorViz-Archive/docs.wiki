@@ -8,7 +8,7 @@ The following sections describe how to create the necessary preconditions for Ex
 2. Start a server on which ExplorViz is monitored
 3. Start monitoring a java application
 
-
+* Start Guide for developers
 # Start Guide for developers:
 
 1. Download and install [Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
@@ -87,7 +87,7 @@ The following subparagraphs describe how to monitor a java application in two di
 	_Hint: It might take a few seconds until your application is monitored. Furthermore relaunch the monitored application if the data stream was incomplete._
 
 ### Start monitoring java applications with windows command-line:
-1. Export your project as an executable jar file. For details see this documentation.
+1. Export your project as an executable jar file. For details see [this documentation ](https://github.com/ExplorViz/Docs/wiki/Example-for-users).
 2. Open the command-line and enter following instruction:
     
     _java -javaagent: yourpath\lib\explorviz-monitoring.jar -jar jarpath\filename.jar_
