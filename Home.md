@@ -145,7 +145,17 @@ This paragraph shows more configuration options to adapt ExplorViz to your expec
    _Hint: The server on which ExplorViz is monitored has to be terminated._
 	         _For authorization problems see the troubleshooting below._
 
-### TABLE
+
+| Parameter                     | Default Value                | Description                                                                                                                                   |
+|-------------------------------|------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
+| writer_target_ip              | 127.0.0.1                    | Defines the target ip where the analysis component/visualization server is running.                                                           |
+| writer_target_port            | 10133                        | Defines the target port where the analysis component/visualization server is running.                                                         |
+| writer_load_balancing_enabled | false                        | Used for cloud scaling. If true, the writer_target_ip paramter is ignored. Instead the monitoring queries the load balancer for an ip adress. |
+| system_name                   | `<UNKNOWN-SYSTEM>`                          | The name of the system belonging to the application                                                                                           |
+| ip_address                    | one ip address of the server | The IP address of the server where the application is running                                                                                 |
+| host_name                     | hostname of the server       | The hostname of the server where the application is running                                                                                   |
+| application_name              | `<UNKNOWN-APPLICATION>`                            | The displayed name of the application                                                                                                         |
+| programming_language          | Java                         | The programming language of the application  
 
 ### Troubleshooting: 
 If you don't have the permission to change the file explorviz-monitoring.jar take the following steps:
