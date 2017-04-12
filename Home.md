@@ -59,7 +59,7 @@ This section is divided into different parts and shows how to monitor a java pro
    _Hint: You have to rename the destination directory if there is already a directory containing parts of Java Runtime Environment._ 
 3. First Copy the file ROOT.war from ExplorViz Binaries to your application server (webapps). 
 Then copy the file explorviz-monitoring.jar to your server’s lib folder.
-4. For an example illustrating the installation and configuration of an Apache Tomcat 8.5 Server on windows klick here.
+4. For an example illustrating the installation and configuration of an Apache Tomcat 8.5 Server on windows [klick here](https://github.com/ExplorViz/Docs/wiki/Example-for-users).
 5. Start the server.
 <br />
 The desired program has to be launched with certain parameters to monitor it with ExplorViz. The following paragraphs show two possible ways to monitor your program.   
