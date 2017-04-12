@@ -26,9 +26,11 @@ The following sections describe how to create the necessary preconditions for Ex
 
 6. Wait until validation is complete and the working directory has build up properly. You can see                                                 the progress right next to the heap size in the picture below.
 
+   _Hint: Errors can be avoided by restarting Eclipse._
+
 ![workspace](https://github.com/ExplorViz/Docs/blob/master/images/building-workspace.png)
 	
-   _Hint: Errors can be avoided by restarting Eclipse._
+   
 
 7. You can skip step 8. if there is already a run launch history containing five entries.  
 
