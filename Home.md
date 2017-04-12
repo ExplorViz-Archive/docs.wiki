@@ -8,7 +8,6 @@ The following sections describe how to create the necessary preconditions for Ex
 2. Start a server on which ExplorViz is monitored
 3. Start monitoring a java application
 
-* Start Guide for developers
 # Start Guide for developers:
 
 1. Download and install [Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
