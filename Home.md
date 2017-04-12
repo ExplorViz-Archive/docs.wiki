@@ -11,9 +11,9 @@ The following sections describe how to create the necessary preconditions for Ex
 
 # Start Guide for developers:
 
-1. Download and install [Java SE Development Kit 8](www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+1. Download and install [Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
-2. Download and extract the [Eclipse IDE for Java and DSL Developers](www.eclipse.org/downloads/packages/eclipse-ide-java-and-dsl-developers/neon3).
+2. Download and extract the [Eclipse IDE for Java and DSL Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-and-dsl-developers/neon3).
 
 3. Start the IDE and install /Google Plugin for Eclipse/Google Plugin for Eclipse 4.4/4.5/4.6 and
 /SDKs/Google Web Toolkit SDK 2.7.0.
