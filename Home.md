@@ -26,7 +26,7 @@ The following sections describe how to create the necessary preconditions for Ex
 
 6. Wait until validation is complete and the working directory has build up properly. You can see                                                 the progress right next to the heap size in the picture below.
 
-###Picture
+### Picture
 	
    _Hint: Errors can be avoided by restarting Eclipse._
 
@@ -39,7 +39,7 @@ The following sections describe how to create the necessary preconditions for Ex
 11. Get access to ExplorViz by clicking **Sign In** without adding any login data.
 12. You can use the **Start Monitoring Test App** as shown in the picture below to get input. Another way to get input is to use your own source code as described in the user’s guide.
 
-###Picture
+### Picture
 
 
 
@@ -77,7 +77,7 @@ The following subparagraphs describe how to monitor a java application in two di
 
     _-javaagent:C\Programme\Apache" "Software" "Foundation\Tomcat" „8.5\lib\explorviz-monitoring.jar_
 
-###Picture
+### Picture
 
 3. Run the main class with the new configuration.
 4. Start your Chrome Browser and navigate to [http://127.0.0.1:8080](http://127.0.0.1:8080).
