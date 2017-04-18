@@ -12,7 +12,7 @@ This paragraph shows more configuration options to adapt ExplorViz to your expec
 
 4. After modifying the file just replace it in the jar file.
 	
-   _Hint: The server on which ExplorViz is visualized has to be terminated._
+   _Hint: The server on which ExplorViz is monitored has to be terminated._
 	         _In case of authorization problems look into the [troubleshooting](https://github.com/ExplorViz/Docs/wiki/Troubleshooting)._
 
 
