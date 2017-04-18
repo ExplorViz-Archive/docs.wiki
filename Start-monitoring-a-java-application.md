@@ -21,7 +21,7 @@ The following sections describe how to monitor a java application in two differe
 	_Hint: It might take a few seconds until your application is monitored. Furthermore relaunch the monitored application if the data stream was incomplete._
 
 ### Start monitoring java applications with windows command-line:
-1. Export your project as an executable jar file. For details see [this documentation ](https://github.com/ExplorViz/Docs/wiki/Example-for-users).
+1. Export your project as an executable jar file. For details see [this documentation ](https://github.com/ExplorViz/Docs/wiki/Creating-an-executable-jar-file).
 2. Open the command-line and enter following instruction:
     
     _java -javaagent: yourpath\lib\explorviz-monitoring.jar -jar jarpath\filename.jar_
