@@ -25,4 +25,4 @@ This section deals with the installation and configuration of the software which
 
 8. Select the project ExplorViz and click run to start the server component. Wait at least until there is a Thread listening on port 10133 and restart Eclipse. The run launch history now contains five entries.
 
-9. Start the server component by clicking ExplorViz Server in the run menu.
+9. Start the server component by clicking **ExplorViz Server** in the run menu.
