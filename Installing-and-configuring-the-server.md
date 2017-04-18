@@ -1,4 +1,4 @@
-You need a server to monitor a java application with ExplorViz. The following steps generally decribe how to install and configure a server on which ExplorViz is monitored.
+You need a server to monitor a java application with ExplorViz. The following steps generally decribe how to install and configure a server on which ExplorViz is visualized.
 
 1. Download [ ExplorViz Binaries](https://www.explorviz.net/download.php).
 2. Download and install [Java Runtime Environment (JRE, Java Runtime)](https://java.com/de/download/).
