@@ -1,5 +1,3 @@
-## Apache Tomcat server on windows
-
 The following steps illustrate the installation and configuration of an Apache Tomcat 8.5 Server on windows. The path used in these steps depends on where you installed Apache Tomcat.
 
 1. Download an [Apache Tomcat version](https://github.com/ExplorViz/Docs/wiki/Home/tomcat.apache.org) greater or equal 8.5.
