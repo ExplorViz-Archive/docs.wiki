@@ -4,7 +4,7 @@ The following section describes how to monitor the Start Monitoring Test App.
 2. Get access to ExplorViz by clicking **Sign In** without adding any login data.
 3. You can use the **Start Monitoring Test App** to get input as shown in the picture below.
    
-   _Hint: If you want to monitor your own source code take the steps in the user's guide and start with [installing and configuring a server](https://github.com/ExplorViz/Docs/wiki/Installing-and-configuring-the-server) on which ExplorViz is monitored._
+   _Hint: If you want to monitor your own source code, take the steps in the user's guide and start with [installing and configuring a server](https://github.com/ExplorViz/Docs/wiki/Installing-and-configuring-the-server) on which ExplorViz is monitored._
 
 ![run-menu](https://github.com/ExplorViz/Docs/blob/master/images/run-menu.png)
    
