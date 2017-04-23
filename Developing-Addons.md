@@ -1,3 +1,10 @@
+# Backend
+Since ExplorViz's backend is defined as a RESTful Web service utilizing the [Jersey framework](https://jersey.java.net/), data exchange is based on resources (e.g. [LandscapeResource](https://github.com/ExplorViz/explorviz-ui-backend/blob/master/src/main/java/net/explorviz/resources/LandscapeResource.xtend)). Plugins may consist of multiple computations, classes etc., but in the end they transport and receive data via one or more resources.
+
+## Developing Rules
+Create your plugin as subpackage of `net.explorviz.plugins` inside of the source folder `plugins` (see [demo plugin](https://github.com/ExplorViz/explorviz-ui-backend/tree/master/plugins/net/explorviz/plugins/demo)). All folders of this `plugins` source folder are scanned for resources. However, please follow the convention to save resources in an additional subpackage of your plugin called `resources`, e.g. `net.explorviz.plugins.virtualreality.resources`. 
+
+# Frontend
 In order to create an addon run `ember addon <addon-name>`. Place your content (routes, templates, components,..) in the subdirectory **addon/**. This is the addon's namespace. Everything you will generate in **addon/** will be exported in **app/** automatically and thus is merged with the application's namespace. Normally you do not have to change anything in **app/**.
 
 ## Developing Rules
