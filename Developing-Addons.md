@@ -5,7 +5,7 @@ Since ExplorViz's backend is defined as a RESTful Web service utilizing the [Jer
 Create your plugin as subpackage of `net.explorviz.plugins` inside of the source folder `plugins` (see [demo plugin](https://github.com/ExplorViz/explorviz-ui-backend/tree/master/plugins/net/explorviz/plugins/demo)). All folders of this `plugins` source folder are scanned for resources. However, please follow the convention to save resources in an additional subpackage of your plugin called `resources`, e.g. `net.explorviz.plugins.virtualreality.resources`. 
 
 # Frontend
-In order to create an addon run `ember addon <addon-name>` or get the [explorviz-frontend-plugin-example] (https://github.com/ExplorViz/explorviz-frontend-plugin-example/tree/master). Place your content (routes, templates, components,..) in the subdirectory **addon/**. This is the addon's namespace. Everything you will generate in **addon/** will be exported in **app/** automatically and thus is merged with the application's namespace. Normally you do not have to change anything in **app/**.
+In order to create an addon run `ember addon <addon-name>` or get the [explorviz-frontend-plugin-example](https://github.com/ExplorViz/explorviz-frontend-plugin-example/tree/master). Place your content (routes, templates, components,..) in the subdirectory **addon/**. This is the addon's namespace. Everything you will generate in **addon/** will be exported in **app/** automatically and thus is merged with the application's namespace. Normally you do not have to change anything in **app/**.
 
 ## Developing Rules
 Pass _AuthenticatedRouteMixin_ to every route you add. This way users have to login in order to access your route. It should look like this: 
