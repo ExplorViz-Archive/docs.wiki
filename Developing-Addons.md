@@ -6,6 +6,7 @@ Create your plugin as subpackage of `net.explorviz.plugins` inside of the source
 
 # Frontend
 In order to create an addon run `ember addon <addon-name>` or get the [explorviz-frontend-plugin-example](https://github.com/ExplorViz/explorviz-frontend-plugin-example/tree/master). Place your content (routes, templates, components,..) in the subdirectory **addon/**. This is the addon's namespace. Everything you will generate in **addon/** will be exported in **app/** automatically and thus is merged with the application's namespace. Normally you do not have to change anything in **app/**.
+For more general information about developing an Ember addon visit [EmberCLI-Extending](https://ember-cli.com/extending/#developing-addons-and-blueprints).
 
 ## Developing Rules
 Pass _AuthenticatedRouteMixin_ to every route you add. This way users have to login in order to access your route. It should look like this: 
