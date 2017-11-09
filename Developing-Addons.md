@@ -20,36 +20,43 @@ export default Ember.Route.extend(AuthenticatedRouteMixin, {
 });
 ```
 In the next step you will make your addon's routes accessible to the application.
-Add the addon routes to the application's router.js and add labels for the buttons in the navigation menu. Create an instance-initializer with `ember g instance-initializer <addon-name>`. It should look like this:
+Create an instance-initializer with `ember g instance-initializer <addon-name>`.
+This instance-initializer will add the addon routes to the applications router and insert labels for the buttons in the navigation menu.
+Your addon is then reachable via a single navbar entry. 
+It should look like this:
 
 ```javascript
 //your-addon-name/addon/instance-initializers/
-import Ember from 'ember';
+import Router from "explorviz-ui-frontend/router";
 
-export function initialize(applicationInstance) {
+export function initialize(appInstance) {
 
-let router = applicationInstance.__container__.lookupFactory('router:main');
-let app = applicationInstance.lookup('route:application');
-navbarService: Ember.inject.service('navbar-labels'),
+  const service = appInstance.lookup("service:page-setup");
 
-//Add label for a button in the application's navigation menu.
-app.get('navbarService').navbarLabels.addObject('<route-name>');
+  if(service){
+    service.get("navbarRoutes").push("Discovery");
+  }
 
-//Add route in application's router.js.
-  router.map(function(){
-	this.route('<route-name>');
-});
-
+  Router.map(function() {
+    this.route("Discovery");
+  });
 }
 
 export default {
-  name: '<instance-initializer-name>',
+  name: 'explorviz-frontend-extension-discovery',
   initialize
 };
 ```
-If you want to test your addon against the application without installing it all the time, use `npm link` to link your addon to the application locally.
 
-## Install Addon
+## Working locally
+If you want to test your addon against the application without installing it all the time, use `npm link` to link your addon to the application locally. Enter the following commands in your CLI:
+
+1. `npm link` in the addons root folder
+2. `npm link <your-addon-name>` in the frontends root folder
+3. Add `"<your-addon-name>": "latest"` to the _devDependencies_ in the frontends _package.json_
+4. `ember s` in the frontend root folder
+
+## Install (remote) Addon
 Run `ember install <git-URL>`. Changes in your addon require `ember init`.
 
 ## Remove Addon
