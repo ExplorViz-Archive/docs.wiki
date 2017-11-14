@@ -56,6 +56,22 @@ If you want to test your addon against the application without installing it all
 3. Add `"<your-addon-name>": "latest"` to the _devDependencies_ in the frontends _package.json_
 4. `ember s` in the frontend root folder
 
+### Live reload
+You can skip the manual restarting of the embedded web server and use an automatic live reload instead. If you work with `npm link` we highly recommend this setting. Add the `isDevelopingAddon` hook to your addons `index.html` as follows
+
+```javascript
+/* jshint node: true */
+'use strict';
+
+module.exports = {
+  name: 'explorviz-frontend-extension-X',
+
+  isDevelopingAddon() {
+    return true;
+  }
+};
+```
+
 ## Install (remote) Addon
 Run `ember install <git-URL>`. Changes in your addon require `ember init`.
 
