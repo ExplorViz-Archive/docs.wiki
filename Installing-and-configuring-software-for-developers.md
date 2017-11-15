@@ -2,7 +2,7 @@ This section deals with the installation and configuration of the software which
 
 1. Download and install [Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
-2. Download and extract the [Eclipse IDE for Java and DSL Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-and-dsl-developers/neon3).
+2. Download and extract the [Eclipse IDE for Java and DSL Developers](http://www.eclipse.org/downloads/packages).
 
 3. Start the IDE and install /Google Plugin for Eclipse/Google Plugin for Eclipse 4.4/4.5/4.6 and
 /SDKs/Google Web Toolkit SDK 2.7.0. In order to install this components please visit [this page](https://developers.google.com/eclipse/docs/download), select the version of the IDE you are using and follow further instructions.  
