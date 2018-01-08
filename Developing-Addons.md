@@ -9,6 +9,9 @@ In order to create an addon run `ember addon <addon-name>` or get the [explorviz
 For more general information about developing an Ember addon visit [EmberCLI-Extending](https://ember-cli.com/extending/#developing-addons-and-blueprints).
 
 ## Developing Rules
+
+### Authentication
+
 Pass _AuthenticatedRouteMixin_ to every route you add. This way users have to login in order to access your route. It should look like this: 
 ```javascript
 //your-addon-name/addon/routes/
@@ -19,6 +22,9 @@ export default Ember.Route.extend(AuthenticatedRouteMixin, {
       //Place your code here.
 });
 ```
+
+### Connecting to core
+
 In the next step you will make your addon's routes accessible to the application.
 Create an instance-initializer with `ember g instance-initializer <addon-name>`.
 This instance-initializer will add the addon routes to the applications router and insert labels for the buttons in the navigation menu.
@@ -45,6 +51,22 @@ export function initialize(appInstance) {
 export default {
   name: 'explorviz-frontend-extension-discovery',
   initialize
+};
+```
+
+### How to use CSS
+
+Create a file called `style.css` in your addon's *vendor* folder. Then, open the addon's *index.js* file and apply necessary changes based on the following code segment
+
+```javascript
+//your-addon-name/index.js
+module.exports = {
+  name: 'your-addon-name',
+
+  included: function(app) {
+    this._super.included.apply(this, arguments);    
+    app.import('vendor/style.css');
+  }
 };
 ```
 
