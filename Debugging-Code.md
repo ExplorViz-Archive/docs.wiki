@@ -9,5 +9,11 @@ Use debug statements, e.g., `this.debug("my log message", myToBeLoggedObject);` 
 3. `debug.enable('*');` : Google Chrome will log executed log statement
 
 ### JS Code Debugging
+1. Open your Google Chrome Dev Tools (Ctrl + Shift + J in Windows)
+2. Add the `debugger;` statement to any reachable code segment
+3. If the execution reaches the `debugger;` statement, it will pause and highlight the break point in your dev tools. Furthermore you are able to see variables inside of this scope in the *Scope* section.
 
+The screenshot below shows an exemplary execution:
+
+![dev-tools-debugging](https://github.com/ExplorViz/Docs/blob/master/images/dev-tools-debugging.png)
 
