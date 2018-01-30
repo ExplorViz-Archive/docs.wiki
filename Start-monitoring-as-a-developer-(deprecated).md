@@ -1,3 +1,9 @@
+`DEPRECATED documentation`
+
+This documentation adresses ExplorViz Legacy. For our new architecture, please visit the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
+
+***
+
 The following section describes how to monitor the Start Monitoring Test App. 
 
 1. Start your Chrome Browser and navigate to [http://localhost:8888](http://localhost:8888).
