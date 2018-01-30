@@ -1,3 +1,9 @@
+`DEPRECATED documentation`
+
+This documentation adresses ExplorViz Legacy. For our new architecture, please visit the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
+
+***
+
 The following steps illustrate the installation and configuration of an Apache Tomcat 8.5 Server on windows. The path used in these steps depends on where you installed Apache Tomcat.
 
 1. Download an [Apache Tomcat version](https://tomcat.apache.org) greater or equal 8.5.
