@@ -1,3 +1,9 @@
+`DEPRECATED documentation`
+
+This documentation adresses ExplorViz Legacy. For our new architecture, please visit the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
+
+***
+
 This section deals with the monitoring configuration regarding to which components of the software are visualized.
 
 1. The monitoring configuration file **aop.xml** resides in the file explorviz-monitoring.jar which is stored in your server’s lib folder. 
