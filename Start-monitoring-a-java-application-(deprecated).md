@@ -1,3 +1,9 @@
+`DEPRECATED documentation`
+
+This documentation adresses ExplorViz Legacy. For our new architecture, please visit the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
+
+***
+
 The following sections describe how to monitor a java application in two different ways
 ### Start monitoring java applications with Eclipse:
 1. Click right on your project, go to **Run as** and select **Run Configuration**.
