@@ -1,3 +1,8 @@
+`DEPRECATED documentation`
+
+This documentation adresses ExplorViz Legacy. For our new architecture, please visit the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
+
+***
 You need a server to monitor a java application with ExplorViz. The following steps generally decribe how to install and configure a server on which ExplorViz is visualized.
 
 1. Download [ ExplorViz Binaries](https://www.explorviz.net/download.php).
