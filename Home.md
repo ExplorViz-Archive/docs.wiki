@@ -10,22 +10,7 @@ The following sections describe how to create the necessary preconditions for Ex
 
 # Start Guide for developers:
 
-* [Install and configure the required software for developers](https://github.com/ExplorViz/Docs/wiki/Installing-and-configuring-software-for-developers)
-* [Start monitoring](https://github.com/ExplorViz/Docs/wiki/Start-monitoring-as-a-developer)
-
-
-
-
-
-# Start Guide for Users:
-
-This section is divided into different parts and shows how to monitor a java program with ExplorViz. Therefore a local server is needed on which ExplorViz is monitored. 
-
-* [Install and configure a server on which ExplorViz is monitored](https://github.com/ExplorViz/Docs/wiki/Installing-and-configuring-the-server)
-   * [For example an Apache Tomcat server on windows](https://github.com/ExplorViz/Docs/wiki/Apache-Tomcat-server-on-windows)
-* [Start monitoring a java application](https://github.com/ExplorViz/Docs/wiki/Start-monitoring-a-java-application)
-* [Set Up the Monitoring](https://github.com/ExplorViz/Docs/wiki/Set-Up-the-Monitoring)
-* [Adjust the Configuration Options](https://github.com/ExplorViz/Docs/wiki/Configuration-Options)
+* Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend)
 
 
 
