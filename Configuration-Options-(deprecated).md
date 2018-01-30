@@ -1,3 +1,9 @@
+`DEPRECATED documentation`
+
+This documentation adresses ExplorViz Legacy. For our new architecture, please visit the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
+
+***
+
 This paragraph shows more configuration options to adapt ExplorViz to your expectations.
 
 1. The ExplorViz configuration file **explorviz.live_trace_processing.default.properties** also resides in the file explorviz-monitoring.jar which is stored in your server’s lib folder. 
