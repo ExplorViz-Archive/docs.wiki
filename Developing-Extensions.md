@@ -10,6 +10,9 @@ For more information about developing an Ember addons visit [EmberCLI-Extending]
 
 ## Development Hints
 
+### Setup
+After generating your Ember addon make sure that `ember-cli-htmlbars` in the file *package.json* is an entry of **dependencies** and not **devDependencies**.
+
 ### Connecting to core
 
 The next step will make your addon's routes (and code) accessible to the explorviz-frontend.
