@@ -1,0 +1,131 @@
+# Backend
+Since ExplorViz's backend is defined as a RESTful Web service utilizing the [Jersey framework](https://jersey.java.net/), data exchange is based on resources (e.g. [LandscapeResource](https://github.com/ExplorViz/explorviz-backend/blob/master/src/main/java/net/explorviz/resources/LandscapeResource.xtend)). Extensions may consist of multiple computations, classes etc., but in the end they transport and receive data via one or more resources.
+
+## Development
+Follow the instructions in the provided [Dummy Extension](https://github.com/ExplorViz/explorviz-backend-extension-dummy).
+
+# Frontend
+In order to create an extension (or addon in ember space) run `ember addon <addon-name>`. The main direcotry of your addon is the subdirectory **addon/**. Everything that you generate (routes, templates, components,..) will be put in the **addon/** folder and finally exported in **app/** automatically, thus it will be merged with the application's namespace. Normally, you do not have to change anything in **app/**.
+For more information about developing an Ember addons visit [EmberCLI-Extending](https://ember-cli.com/extending/#developing-addons-and-blueprints).
+
+## Development Hints
+
+### Connecting to core
+
+The next step will make your addon's routes (and code) accessible to the explorviz-frontend.
+Create an instance-initializer with `ember g instance-initializer <addon-name>`.
+This instance-initializer will add the addon routes to the applications router and insert labels for the buttons in the navigation menu.
+Your addon is then reachable via a single navbar entry. 
+It should look like this:
+
+```javascript
+//your-addon-name/addon/instance-initializers/
+import Router from "explorviz-frontend/router";
+
+export function initialize(appInstance) {
+
+  const service = appInstance.lookup("service:page-setup");
+
+  if(service){
+    service.get("navbarRoutes").push("Discovery");
+  }
+
+  Router.map(function() {
+    this.route("Discovery");
+  });
+}
+
+export default {
+  name: 'explorviz-frontend-extension-discovery',
+  initialize
+};
+```
+
+### Reset Route
+Most of the time the entry point of your extension is a [Ember Route](https://guides.emberjs.com/v2.18.0/routing/defining-your-routes/). Your routes are automatically added to the frontend's navbar and therefore are easily invocable by clicking the respective navbar entry. Every route should always extend the frontend's *base-route* as shown below:
+
+```javascript
+//your-addon-name/addon/routes/myroute.js
+import BaseRoute from 'explorviz-frontend/routes/base-route';
+
+export default BaseRoute.extend({
+
+  actions: {
+    // @Override BaseRoute
+    resetRoute() {
+      // your cleanup code here
+    }
+  }
+
+});
+```
+
+The *resetRoute* is called whenever users click on the navbar entry of the route. It does *not* cleanup anything on its own, you have to define the cleanup code first. Have a look at the [visualization route](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/routes/visualization.js), the corresponding controller and template for starters.
+
+### Authentication
+
+Pass _AuthenticatedRouteMixin_ to every route you add. This way users have to login in order to access your route. Base on the example above, it should look like this: 
+```javascript
+//your-addon-name/addon/routes/myroute.js
+import BaseRoute from 'explorviz-frontend/routes/base-route';
+import AuthenticatedRouteMixin from 'ember-simple-auth/mixins/authenticated-route-mixin';
+
+export default BaseRoute.extend(AuthenticatedRouteMixin, {
+
+  actions: {
+    // @Override BaseRoute
+    resetRoute() {
+      // your cleanup code here
+    }
+  }
+
+});
+```
+
+### How to use CSS
+
+Create a file called `style.css` in your addon's *vendor* folder. Then, open the addon's *index.js* file and apply necessary changes based on the following code segment
+
+```javascript
+//your-addon-name/index.js
+module.exports = {
+  name: 'your-addon-name',
+
+  included: function(app) {
+    this._super.included.apply(this, arguments);    
+    app.import('vendor/style.css');
+  }
+};
+```
+
+## Working locally
+If you want to test your addon against the application without installing it all the time, use `npm link` to link your addon to the application locally. Enter the following commands in your CLI (you might need to use sudo):
+
+1. `npm link` in the addons root folder
+2. `npm link <your-addon-name>` in the frontends root folder
+3. Add `"<your-addon-name>": "latest"` **at the end** of the _devDependencies_ in the frontends _package.json_
+4. `ember s` in the frontend root folder
+
+**Attention:** There might be an error, if the frontend dependencies are updated, while you are working locally with your addon. Be sure to temporally remove `"<your-addon-name>": "latest"` from the frontends `package.json`. Then update your dependencies and readd `"<your-addon-name>": "latest"`.
+
+### Live reload
+You can skip the manual restarting of the embedded web server and use an automatic live reload instead. If you work with `npm link` we highly recommend this setting. Add the `isDevelopingAddon` hook to your addons `index.html` as follows
+
+```javascript
+/* jshint node: true */
+'use strict';
+
+module.exports = {
+  name: 'explorviz-frontend-extension-X',
+
+  isDevelopingAddon() {
+    return true;
+  }
+};
+```
+
+## Install (remote) Addon
+Run `ember install <git-URL>`. Changes in your addon require `ember init`.
+
+## Remove Addon
+Remove the addon from application's package.json. Then run `npm prune`.
