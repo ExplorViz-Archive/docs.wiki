@@ -63,7 +63,7 @@ export default BaseRoute.extend({
 });
 ```
 
-The *resetRoute* is called whenever users click on the navbar entry of the route. It does *not* cleanup anything on its own, you have to define the cleanup code first. Have a look at the [visualization route](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/routes/visualization.js), the corresponding controller and template for starters.
+The *resetRoute* is called whenever users click on the navbar entry of the route. It does *not* cleanup anything on its own, you have to define the cleanup code first. Have a look at `resetView` in the [visualization route](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/routes/visualization.js), the [corresponding controller](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/controllers/visualization.js) and the [visualization route template](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/templates/visualization.hbs) for starters.
 
 ### Authentication
 
