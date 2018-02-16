@@ -1,5 +1,11 @@
 This page presents how one can enable and use debugging modes for the frontend and backend.
 
+## Backend
+### Eclipse Remote Debugging ###
+1. Procedure: Start GradleTask `appRunDebug` to start the Debugging Server on Port `5005`
+2. Setup Debugging: `Run -> Debug Configuration -> Remote Java Application`. Use Port `5005`
+3. Run the Debug Configuration
+
 ## Frontend
 ### JS Code Logging
 Use debug statements, e.g., `this.debug("my log message", myToBeLoggedObject);` to log any information from your code. You must enable the logging in Google Chrome by passing the logging targets to the debugger. Open the Chrome Dev Tools (Ctrl + Shift + J in Windows) and insert one of the following commands into the console:
