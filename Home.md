@@ -12,7 +12,7 @@ The following sections describe how to create the necessary preconditions for Ex
 
 * Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend)
 
-
+* Take a look at [Developing Extensions](https://github.com/ExplorViz/Docs/wiki/Developing-Extensions)
 
 
 	
