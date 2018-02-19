@@ -8,7 +8,7 @@ The following sections describe how to create the necessary preconditions for [E
 2. Start a server on which ExplorViz should run (a fully-configured docker container can be found [here](https://github.com/ExplorViz/explorviz-docker).
 3. Start monitoring a Java application (a sample application can be found [here](https://github.com/czirkelbach/kiekerSampleApplication).
 
-# Start Guide for developers:
+# Start guide for developers:
 
 1. Install the latest [Chrome Browser](https://www.google.de/chrome/index.html).
 2. Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
