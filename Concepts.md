@@ -1,4 +1,5 @@
-# Rendering loop
+# Frontend
+## Rendering loop
 
 TODO This article describes the rendering loop of ExplorViz's frontend rendering components.
 
