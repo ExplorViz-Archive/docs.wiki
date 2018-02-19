@@ -10,8 +10,9 @@ The following sections describe how to create the necessary preconditions for [E
 
 # Start Guide for developers:
 
-1. Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
-2. Take a look at [Developing Extensions](https://github.com/ExplorViz/Docs/wiki/Developing-Extensions).
+1. Install the latest [Chrome Browser](https://www.google.de/chrome/index.html).
+2. Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
+3. Take a look at [Developing Extensions](https://github.com/ExplorViz/Docs/wiki/Developing-Extensions).
 
 
 	
