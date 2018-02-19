@@ -1,18 +1,17 @@
 Welcome to the Docs wiki!
 
-The following sections describe how to create the necessary preconditions for ExplorViz as well as how to install and configure it. The first section describes the general procedure how to get started with ExplorViz. The second section offers more detailed information how to get started with ExplorViz as a developer. The last section is intended for the users and therefore more detailed.
+The following sections describe how to create the necessary preconditions for [ExplorViz](https://www.explorviz.net) as well as how to install and configure it. The first section describes the general procedure for users on how [ExplorViz](https://www.explorviz.net) can be used. The second section offers more detailed information how to get started with [ExplorViz](https://www.explorviz.net) as a developer.
 
-# General procedure:
+# Start guide for users:
 
-1. Install the latest Chrome Browser
-2. Start a server on which ExplorViz is monitored
-3. Start monitoring a java application
+1. Install the latest [Chrome Browser](https://www.google.de/chrome/index.html).
+2. Start a server on which ExplorViz should run (a fully-configured docker container can be found [here](https://github.com/ExplorViz/explorviz-docker).
+3. Start monitoring a Java application (a sample application can be found [here](https://github.com/czirkelbach/kiekerSampleApplication).
 
 # Start Guide for developers:
 
-* Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend)
-
-* Take a look at [Developing Extensions](https://github.com/ExplorViz/Docs/wiki/Developing-Extensions)
+1. Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
+2. Take a look at [Developing Extensions](https://github.com/ExplorViz/Docs/wiki/Developing-Extensions).
 
 
 	
