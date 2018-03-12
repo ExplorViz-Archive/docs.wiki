@@ -4,6 +4,9 @@ Since ExplorViz's backend is defined as a RESTful Web service utilizing the [Jer
 ## Development
 Follow the instructions in the provided [Dummy Extension](https://github.com/ExplorViz/explorviz-backend-extension-dummy).
 
+### Accessing the data model
+In order to access the data model in an extension, please use the provided [API](https://github.com/ExplorViz/explorviz-backend/blob/popups-30/src/main/java/net/explorviz/api/ExtensionAPI.java) and its included [Interface](https://github.com/ExplorViz/explorviz-backend/blob/popups-30/src/main/java/net/explorviz/api/ExtensionAPIImpl.java).
+
 # Frontend
 In order to create an extension (or addon in ember space) run `ember addon <addon-name>`. The main direcotry of your addon is the subdirectory **addon/**. Everything that you generate (routes, templates, components,..) will be put in the **addon/** folder and finally exported in **app/** automatically, thus it will be merged with the application's namespace. Normally, you do not have to change anything in **app/**.
 For more information about developing an Ember addons visit [EmberCLI-Extending](https://ember-cli.com/extending/#developing-addons-and-blueprints).
