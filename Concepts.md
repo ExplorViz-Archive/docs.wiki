@@ -1,6 +1,6 @@
 # Backend
 ## Data Model
-[![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.2.0.svg) ](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.2.0.svg)
+[![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.2.0.svg) ](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.2.0.pdf)
 
 [![](img.jpg)](img.jpg)
 
