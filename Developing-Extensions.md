@@ -104,6 +104,96 @@ module.exports = {
 };
 ```
 
+### Render a landscape or application
+You can use the ready-made landscape and application visualizations in your extension.
+This is useful, if you for example create custom landscapes or applications and simply want to use the existing rendering.
+Add the following in your extension's route template, where `yourCustomLandscape` is your landscape (see [Visualization route template](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/templates/visualization.hbs) and the corresponding [route's controller](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/controllers/visualization.js)). Note the variable binding:
+
+```javascript
+//your-addon-name/addon/templates/myroute.js
+{{visualization/rendering/landscape-rendering latestLandscape=yourCustomLandscape}}
+```
+
+If you continuously change entities of your overall landscape, you have to call the globally accessible `redrawScene` function of the `renderingService`, e.g. in your route's controller:
+
+```javascript
+//your-addon-name/addon/controller/myroute.js
+import { inject as service } from "@ember/service";
+
+export default MyRoute.extend({
+  renderingService: service(),
+
+  updateModel() {
+    // update your entity and then call
+    this.get('renderingService').redrawScene();
+  }
+});
+```
+
+If you need to listen to events (`singleClick`, `doubleClick`) and execute your custom code, do the following (similar for application interaction). Again, note the binding in the template:
+```javascript
+//your-addon-name/addon/controller/myroute.js
+import { inject as service } from "@ember/service";
+import { getOwner } from '@ember/application';
+import LandscapeInteraction from
+    'explorviz-frontend/utils/landscape-rendering/interaction';
+
+export default MyRoute.extend({
+  renderingService: service(),
+
+  updateModel() {
+    // update your entity and then call
+    this.get('renderingService').redrawScene();
+  },
+
+  initMyListeners() {
+    const landscapeInteraction = LandscapeInteraction.create(getOwner(this).ownerInjection());
+    this.set('landscapeInteraction', landscapeInteraction);
+
+    this.get('landscapeInteraction').on('singleClick', function(emberModel) {
+      console.log(emberModel);
+    });
+
+    this.get('landscapeInteraction').on('doubleClick', function(emberModel) {
+      console.log(emberModel);
+    });
+  }
+});
+```
+```javascript
+//your-addon-name/addon/templates/myroute.js
+{{visualization/rendering/landscape-rendering latestLandscape=yourCustomLandscape interaction=landscapeInteraction}}
+```
+
+You can even customize your interaction object and for example define a complete new behavior for the single click handler:
+```javascript
+//your-addon-name/addon/controller/myroute.js
+import { inject as service } from "@ember/service";
+import { getOwner } from '@ember/application';
+import LandscapeInteraction from
+    'explorviz-frontend/utils/landscape-rendering/interaction';
+
+export default MyRoute.extend({
+  renderingService: service(),
+
+  updateModel() {
+    // update your entity and then call
+    this.get('renderingService').redrawScene();
+  },
+
+  initMyListeners() {
+    const landscapeInteraction = LandscapeInteraction.create(getOwner(this).ownerInjection());
+    landscapeInteraction.handleSingleClick = function(mouse) {
+      // console.log(mouse);
+      // do your stuff, but keep in mind that the pre-defined functionality
+      // is now gone
+    };
+
+    this.set('landscapeInteraction', landscapeInteraction);    
+  }
+});
+```
+
 ## Working locally
 If you want to test your addon against the application without installing it all the time, use `npm link` to link your addon to the application locally. Enter the following commands in your CLI (you might need to use sudo):
 
