@@ -205,7 +205,7 @@ If you want to test your addon against the application without installing it all
 **Attention:** There might be an error, if the frontend dependencies are updated, while you are working locally with your addon. Be sure to temporally remove `"<your-addon-name>": "latest"` from the frontends `package.json`. Then update your dependencies and readd `"<your-addon-name>": "latest"`.
 
 ### Live reload
-You can skip the manual restarting of the embedded web server and use an automatic live reload instead. If you work with `npm link` we highly recommend this setting. Add the `isDevelopingAddon` hook to your addons `index.html` as follows
+You can skip the manual restarting of the embedded web server and use an automatic live reload instead. If you work with `npm link` we highly recommend this setting. Add the `isDevelopingAddon` hook to your addons `index.js` as follows
 
 ```javascript
 /* jshint node: true */
