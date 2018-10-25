@@ -12,8 +12,6 @@ Given the 3D city metaphor visualization of an application, we investigate new i
 
 The usability and effectiveness of ExplorViz has been investigated in controlled experiments which resulted in increased efficiency and effectiveness over competing approaches.
 
-This project is a WIP replica of ExplorViz's visualization component. It substitutes GWT client-code with EmberJS. This is only the frontend, you will need the backend as well for production. However, you can mock the backend as shown in the development section below.
-
 # Start guide for users:
 
 1. Install the latest [Chrome Browser](https://www.google.de/chrome/index.html).
