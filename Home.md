@@ -1,4 +1,6 @@
-Welcome to the Docs wiki!
+![](https://github.com/ExplorViz/Docs/blob/master/images/explorviz-logo.png)
+
+Welcome to the [ExplorViz](https://www.explorviz.net) documentation (Docs) wiki!
 
 The following sections describe how to create the necessary preconditions for [ExplorViz](https://www.explorviz.net) as well as how to install and configure it. The first section describes the general procedure for users on how [ExplorViz](https://www.explorviz.net) can be used. The second section offers more detailed information how to get started with [ExplorViz](https://www.explorviz.net) as a developer.
 
