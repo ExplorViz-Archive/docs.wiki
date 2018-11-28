@@ -1,6 +1,9 @@
 # Backend
-## Data Model (v1.2.0)
-[![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.2.0.svg) ](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.2.0.pdf)
+## Data Model (v1.3.0)
+This UML classdiagram illustrates the employed data model for handling and storing reconstructed software landscapes.
+All classes extend the class "BaseEntity", except for the class "timestamp"
+
+[![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/ExplorViz-Data-Model-1.3.0.svg) ](https://github.com/ExplorViz/Docs/blob/master/images/concepts/ExplorViz-Data-Model-1.3.0.pdf)
 
 [![](img.jpg)](img.jpg)
 
