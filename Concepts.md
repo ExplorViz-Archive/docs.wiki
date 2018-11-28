@@ -1,7 +1,7 @@
 # Backend
 ## Data Model (v1.3.0)
 This UML classdiagram illustrates the employed data model for handling and storing reconstructed software landscapes.
-All classes extend the class "BaseEntity", except for the class "timestamp"
+All classes extend the basic class "BaseEntity".
 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/ExplorViz-Data-Model-1.3.0.svg) ](https://github.com/ExplorViz/Docs/blob/master/images/concepts/ExplorViz-Data-Model-1.3.0.pdf)
 
