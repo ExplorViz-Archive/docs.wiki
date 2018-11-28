@@ -1,10 +1,8 @@
 This page presents how one can enable and use debugging modes for the [frontend](https://github.com/ExplorViz/explorviz-frontend) and [backend](https://github.com/ExplorViz/explorviz-backend).
 
 ## Backend
-### Eclipse Remote Debugging ###
-1. Start the GradleTask `appRunDebug` to start the Debugging Server on Port `5005`
-2. Setup Debugging: `Run -> Debug Configuration -> Remote Java Application`. Use Port `5005`
-3. Run the Debug Configuration
+### Eclipse Debugging ###
+Select the related Run Configuration from `explorViz-backend/run-configurations`, e.g., `ExplorViz-Landscape.launch`, and run it via `Debug`. 
 
 ## Frontend
 ### JS Code Logging
