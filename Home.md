@@ -14,7 +14,7 @@ The usability and effectiveness of ExplorViz has been investigated in controlled
 
 # Start guide for users:
 
-1. Install the latest [Chrome Browser](https://www.google.de/chrome/index.html).
+1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
 2. Start a server on which ExplorViz should run (a fully-configured docker container can be found [here](https://github.com/ExplorViz/explorviz-docker)).
 3. Start monitoring an (Java) application 
    1. A sample application can be found [here](https://github.com/czirkelbach/kiekerSampleApplication).
@@ -22,7 +22,7 @@ The usability and effectiveness of ExplorViz has been investigated in controlled
 
 # Start guide for developers:
 
-1. Install the latest [Chrome Browser](https://www.google.de/chrome/index.html).
+1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
 2. Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
 3. Take a look at [Developing Extensions](https://github.com/ExplorViz/Docs/wiki/Developing-Extensions).
 
