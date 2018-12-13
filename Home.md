@@ -12,7 +12,7 @@ Given the 3D city metaphor visualization of an application, we investigate new i
 
 The usability and effectiveness of ExplorViz has been investigated in controlled experiments which resulted in increased efficiency and effectiveness over competing approaches.
 
-# Start guide for users:
+# Start guide for users (Version 1.1.0 and later)
 
 1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
 2. Start a server on which ExplorViz should run (a fully-configured docker container can be found [here](https://github.com/ExplorViz/explorviz-docker)).
@@ -20,11 +20,8 @@ The usability and effectiveness of ExplorViz has been investigated in controlled
    1. A sample application can be found [here](https://github.com/czirkelbach/kiekerSampleApplication).
    2. To instrument your own application, the fundamental monitoring set up can be found [here](https://github.com/ExplorViz/explorviz-monitoring).
 
-# Start guide for developers:
+# Start guide for developers (Version 1.1.0 and later)
 
 1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
 2. Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
 3. Take a look at [Developing Extensions](https://github.com/ExplorViz/Docs/wiki/Developing-Extensions).
-
-
-	
