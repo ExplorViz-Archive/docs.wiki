@@ -14,3 +14,7 @@ The usability and effectiveness of ExplorViz has been investigated in controlled
 # Quick Start Guides
 - [Quick Start Guide for Users](https://github.com/ExplorViz/docs/wiki/Quick-Start-Guide-for-Users)
 - [Quick Start Guide for Developers](https://github.com/ExplorViz/docs/wiki/Quick-Start-Guide-for-Developers)
+
+# Archived Repositiories
+In 2016 we startet to a migration and modernization of our employed architecture due to several reasons.
+All subprojects can be found in means of Github repositories [here](https://build.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive).
