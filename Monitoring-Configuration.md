@@ -1,7 +1,48 @@
+The monitoring data is gathered by the [Kieker](http://kieker-monitoring.net) monitoring component.
+At the moment, we are only supporting to monitor Java applications. Other languages will appear shortly.
+
 ## Version 1.2.0 and later (latest version)
+### Monitoring Setup
+
+1. Download the [monitoring example configuration](https://github.com/ExplorViz/explorviz-monitoring/archive/master.zip).
+
+2. Currently the following Kieker aspects are configured:
+- *aspectj.operationExecution.FullInstrumentationNoGetterAndSetter (Java application calls)*
+- *aspectj.database.Fullinstrumentation (JDBC related database calls)*
+
+> Attention
+>
+> This set up is provided to instrument directly executed Java applications.
+> The set up for application servers is under revision right now and will be released later.
+
+3. Start the monitoring:
+`./runMonitoredApplication.sh` (Unix) or `./runMonitoredApplication.bat` (Windows)
+
+The monitoring script is running until termination.
+
+### Configuration Options
+#### Monitoring scope
+Path: `META-INF/aop.xml`
+- Choose the packages, which should be monitored
+
+	`<include within="net.explorviz.sampleApplication..*"/>`
+- Exclude packages, which should **not** be monitored
+
+	`<exclude within="org.apache.commons.logging..*" />`
+	
+#### Application name
+Path: `META-INF/kieker.monitoring.properties`
+- Change the name of the application
+
+	`kieker.monitoring.applicationName=sampleApplication`
+- Change the ip address of the ExplorViz server
+	
+	`kieker.monitoring.writer.tcp.SingleSocketTcpWriter.hostname=localhost`
+	
+	*(only necessary, if the server and monitoring are running on different hosts)*
 
 ## Version 1.1.1 and earlier
-### Monitoring Setup (Kieker)
+### Monitoring Setup
 This section deals with the monitoring configuration regarding to which components of the software are analyzed and afterwards visualized.
 
 1. Download the monitoring component from [here](https://build.se.informatik.uni-kiel.de/jenkins/job/kieker-monitoring/job/kieker/job/master/lastSuccessfulBuild/artifact/build/libs/kieker-1.14-SNAPSHOT-aspectj.jar).
