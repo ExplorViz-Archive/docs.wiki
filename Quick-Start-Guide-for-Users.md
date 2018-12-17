@@ -1,4 +1,3 @@
-# Quick Start Guide for users 
 ## Version 1.2.0 and later (latest version)
 1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
 2. Start a server on which ExplorViz should run (a fully-configured docker container can be found [here](https://github.com/ExplorViz/explorviz-docker)).
