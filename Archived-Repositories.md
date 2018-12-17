@@ -1,1 +1,0 @@
-Archived Github repositories of ExplorViz can be found [here](https://build.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive).
