@@ -1,4 +1,3 @@
-# Quick Start Guide for developers 
 ## Version 1.2.0 and later (latest version)
 1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
 2. Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
