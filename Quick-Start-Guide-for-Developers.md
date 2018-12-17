@@ -15,4 +15,6 @@
 7. Start the Server component by clicking `ExplorViz Server` in the run menu.
 8. Start your Chrome Browser and navigate to `http://localhost:8888`.
 9. After each change to the source code, you can press `F5` to see the conducted changes.
-10. To get input, you can use the `Start Monitoring Test App` from the run menu or proceed like described in the *Quick Start Guide* above. 
+10. To get input, you can use the `Start Monitoring Test App` from the run menu or proceed like described in the *Quick Start Guide* above.
+
+11. (Optional) All Git projects up to version 1.1.1 can be found [here](https://build.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive). 
