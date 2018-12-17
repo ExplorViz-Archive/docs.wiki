@@ -10,3 +10,7 @@ ExplorViz uses dynamic analysis techniques to provide live trace visualization o
 Given the 3D city metaphor visualization of an application, we investigate new interaction styles and higher immersion for a more effective and efficient program comprehension process. For this purpose, we utilize uprising technologies and evaluate developed approaches in experiments with real test subjects.
 
 The usability and effectiveness of ExplorViz has been investigated in controlled experiments which resulted in increased efficiency and effectiveness over competing approaches.
+
+# Quick Start Guides
+- [Quick Start Guide for Users](https://github.com/ExplorViz/docs/wiki/Quick-Start-Guide-for-Users)
+- [Quick Start Guide for Developers](https://github.com/ExplorViz/docs/wiki/Quick-Start-Guide-for-Developers)
