@@ -10,4 +10,4 @@
 2. Put the `ROOT.war` into your application server (e.g., [Apache Tomcat](http://tomcat.apache.org)).
 3. Add the `explorviz-monitoring.jar` to your application's `lib` folder.
 4. Locally start your application with the additional parameter `-javaagent:lib/explorviz-monitoring.jar`.
-5. Open `http://127.0.0.1:8080` in your HTML5 compatible browser (e.g., Chrome). As default, ExplorViz monitors all method calls. You might want to configure the monitoring beforehand.
+5. Open `http://127.0.0.1:8080` in your HTML5 compatible browser (e.g., Chrome). As default, ExplorViz monitors all method calls. You might want to configure the monitoring beforehand as described in [Monitoring Configuration](https://github.com/ExplorViz/docs/wiki/Monitoring-Configuration).
