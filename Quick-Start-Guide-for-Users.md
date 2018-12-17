@@ -1,9 +1,9 @@
 ## Version 1.2.0 and later (latest version)
 1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
 2. Start a server on which ExplorViz should run (a fully-configured docker container can be found [here](https://github.com/ExplorViz/explorviz-docker)).
-3. Start monitoring an (Java) application 
-   1. A sample application can be found [here](https://github.com/czirkelbach/kiekerSampleApplication).
-   2. To instrument your own application, the fundamental monitoring set up can be found [here](https://github.com/ExplorViz/explorviz-monitoring).
+3. Start monitoring an application 
+   - A fully instrumented sample Java application can be found [here](https://github.com/ExplorViz/docs/wiki/Monitoring-Configuration).
+   - To instrument your own application, take a look at the fundamental [monitoring configuration](https://github.com/ExplorViz/docs/wiki/Monitoring-Configuration).
 
 ## Version 1.1.1 and earlier
 1. Download the [latest release](https://github.com/ExplorViz/ExplorViz/releases/latest).
