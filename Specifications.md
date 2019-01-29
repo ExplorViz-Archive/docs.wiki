@@ -1,7 +1,9 @@
 # Backend
 ## Data Model (v1.3.0)
 This UML classdiagram illustrates the employed data model for handling and storing reconstructed software landscapes.
-All classes extend the basic class "BaseEntity".
+All classes extend the basic class "BaseEntity". 
+
+Please note: Communication (Application- or ClazzCommunication) is always outgoing within our data model.
 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.svg) ](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.pdf)
 
