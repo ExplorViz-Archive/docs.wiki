@@ -1,6 +1,6 @@
 ![](https://github.com/ExplorViz/Docs/blob/master/images/explorviz-logo.png)
 
-Welcome to the [ExplorViz](https://www.explorviz.net) documentation (Docs) wiki!
+Welcome to the [ExplorViz](https://www.explorviz.net) documentation!
 
 The following sections describe the project and how to create the necessary preconditions for [ExplorViz](https://www.explorviz.net), as well as how to install and configure it. The first section describes the general procedure for users on how [ExplorViz](https://www.explorviz.net) can be used. The second section offers more detailed information how to get started with [ExplorViz](https://www.explorviz.net) as a developer.
 
@@ -16,5 +16,5 @@ The usability and effectiveness of ExplorViz has been investigated in controlled
 - [Quick Start Guide for Developers](https://github.com/ExplorViz/docs/wiki/Quick-Start-Guide-for-Developers)
 
 # Archived Repositiories
-In 2016 we startet to a migration and modernization of our employed architecture due to several reasons.
+In 2016 we started to migratie and modernize our employed architecture and technology stack due to several reasons.
 All archived subprojects can be found in means of Github repositories [here](https://build.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive).
