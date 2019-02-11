@@ -1,7 +1,7 @@
 The monitoring data is gathered by the [Kieker](http://kieker-monitoring.net) monitoring component.
 At the moment, we are only supporting to monitor Java applications. Other languages will appear shortly.
 
-## Version 1.2.0 and later (latest version)
+## Version 1.3.0 and later (latest version)
 ### Monitoring Setup
 
 1. Download the [monitoring example configuration](https://github.com/ExplorViz/explorviz-monitoring/archive/master.zip).
