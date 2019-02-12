@@ -15,3 +15,16 @@
 5. Push changes to the server
 * `$ git push origin sourceBranch`
 * `$ git push origin newBranch`
+
+# Docker
+## Remove all containers, images, and volumes
+
+```
+#!/bin/bash
+# Delete all containers
+docker rm $(docker ps -a -q)
+# Delete all images
+docker rmi $(docker images -q)
+# Delete all volumes
+docker volume prune -f
+```
