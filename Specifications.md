@@ -1,5 +1,5 @@
 # Backend
-## Data Model (v1.3.0)
+## Data Model (Version 1.3.0)
 This UML classdiagram illustrates the employed data model for handling and storing reconstructed software landscapes.
 All classes extend the basic class "BaseEntity". 
 
