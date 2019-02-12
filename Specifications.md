@@ -5,12 +5,10 @@ All classes extend the basic class "BaseEntity".
 
 Please note: Communication (Application- or ClazzCommunication) is always outgoing within our data model.
 
-[![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.svg) ](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.pdf)
-
-[![](img.jpg)](img.jpg)
+[![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.pdf)
 
 # Frontend
 ## Rendering loop
 This article illustrates the rendering loop of ExplorViz's frontend rendering components.
 
-![rendering loop](https://github.com/ExplorViz/Docs/blob/master/images/rendering-loop.svg)
+[![](https://github.com/ExplorViz/Docs/blob/master/images/rendering-loop.svg)](https://github.com/ExplorViz/Docs/blob/master/images/rendering-loop.pdf)
