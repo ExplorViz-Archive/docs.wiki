@@ -9,6 +9,6 @@ Please note: Communication (Application- or ClazzCommunication) is always outgoi
 
 # Frontend
 ## Rendering loop
-This article illustrates the rendering loop of ExplorViz's frontend rendering components.
+This diagramm illustrates the rendering loop of ExplorViz's frontend rendering components.
 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/rendering-loop.svg)](https://github.com/ExplorViz/Docs/blob/master/images/rendering-loop.pdf)
