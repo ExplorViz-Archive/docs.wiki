@@ -1,3 +1,13 @@
+# Development Process
+## Github
+Currently, we are working on two branches for the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend) repository.
+
+- `master`: contains the latest stable, but proably not released yet version (Release Candidate)
+- `dev-1`: contains the latest development version
+
+Additionally, we work with feature-based issues and related feature-branches, which are merged into the `dev-1` branch via a pull request.
+
+
 # Ember.js and Node.js
 ## Introduction
 During development, you will probably encounter different issues with Ember.js or Node.js. These will ultimately suspend your development.
