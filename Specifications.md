@@ -17,6 +17,12 @@ This UML classdiagram illustrates the employed data model for handling and stori
 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_User_1.3.1.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_User_1.3.1.pdf)
 
+## Discovery Service Data Model
+### Upcoming Version 1.3.1
+This UML classdiagram illustrates the employed data model for handling the discovery process.
+
+[![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_Discovery_1.3.1.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_Discovery_1.3.1_1.3.1.pdf)
+
 # Frontend
 ## Rendering loop
 This diagramm illustrates the rendering loop of ExplorViz's frontend rendering components.
