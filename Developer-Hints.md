@@ -43,8 +43,16 @@ More details can be seen [here](https://github.com/guard/listen/wiki/Increasing-
 #!/bin/bash
 # Delete all containers
 docker rm $(docker ps -a -q)
+# Delete all ExplorViz images
+docker rmi -f $(docker images "explorviz/*" -q)
 # Delete all images
 docker rmi $(docker images -q)
 # Delete all volumes
 docker volume prune -f
 ```
+
+# MongoDB Compass
+1. Download and install the MongoDB GUI Interface for [macOS](https://downloads.mongodb.com/compass/mongodb-compass-1.16.4-darwin-x64.dmg), [Windows](https://downloads.mongodb.com/compass/mongodb-compass-1.16.4-win32-x64.msi), or [Linux](https://downloads.mongodb.com/compass/mongodb-compass_1.16.4_amd64.deb)
+2. Start the tool
+3. Change host settings if necessary, e.g., port `27018` for landscape DB
+4. Hit `Connect` and inspect the MongoDB instance and its saved documents
