@@ -1,5 +1,5 @@
 # Backend
-## Landscape Data Model
+## Landscape Service Data Model
 This UML classdiagram illustrates the employed data model for handling and storing reconstructed software landscapes.
 All classes extend the basic class "BaseEntity". 
 
@@ -10,6 +10,12 @@ Please note: Communication (Application- or ClazzCommunication) is always outgoi
 
 ### Version 1.3.0 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.pdf)
+
+## User Service Data Model
+### Upcoming Version 1.3.1
+This UML classdiagram illustrates the employed data model for handling and storing users.
+
+[![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_User_1.3.1.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_User_1.3.1.pdf)
 
 # Frontend
 ## Rendering loop
