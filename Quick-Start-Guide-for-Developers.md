@@ -2,7 +2,7 @@
 1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
 2. Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
 3. Take a look at [Developer Hints](https://github.com/ExplorViz/Docs/wiki/Developer-Hints).
-5. Take a look at [Extensions](https://github.com/ExplorViz/Docs/wiki/Developing-Extensions).
+5. Take a look at [Extensions](https://github.com/ExplorViz/Docs/wiki/Extensions).
 5. Take a look at [Debugging Code](https://github.com/ExplorViz/docs/wiki/Debugging-Code).
 
 ***
