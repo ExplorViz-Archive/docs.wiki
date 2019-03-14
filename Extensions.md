@@ -4,18 +4,18 @@ The extensions are currently under development in order to be used with the late
 <!-- complete emoji overview: https://github.com/liguoqinjim/github_emoji/tree/master/github_all -->
 
 ## available in Q2 2019 (planned)
-Extension Name | Backend Extension | Frontend Extension
+Extension Name | Backend Extension Status | Frontend Extension Status 
 :---  | :---: | :---:
 Virtual Reality Mode | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-vr) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-vr)
 
 ## available in Q4 2019 (planned)
 
-Extension Name | Backend Extension | Frontend Extension
+Extension Name | Backend Extension Status  | Frontend Extension Status
 :---  | :---: | :---:
-ColorPicker    | - | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
-Version Comparison | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
-Architecture Conformance Checking | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
-Model Editor | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
+ColorPicker    | - | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
+Version Comparison | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
+Architecture Conformance Checking | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
+Model Editor | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
 
 # Extension Installation
 At the moment installing extensions (called addons in the frontend) is only possible in the development setup.
