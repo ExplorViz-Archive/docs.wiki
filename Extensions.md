@@ -1,19 +1,51 @@
-# Backend
+# Extension Overview
+The extensions are currently under development in order to be used with the latest stable version 1.3.0.
+
+<!-- complete emoji overview: https://github.com/liguoqinjim/github_emoji/tree/master/github_all -->
+
+## available in Q2 2019 (planned)
+Extension Name | Backend Extension | Frontend Extension
+:---  | :---: | :---:
+Virtual Reality Mode | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-vr) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-vr)
+
+## available in Q4 2019 (planned)
+
+Extension Name | Backend Extension | Frontend Extension
+:---  | :---: | :---:
+ColorPicker    | - | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
+Version Comparison | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
+Architecture Conformance Checking | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
+Model Editor | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
+
+# Extension Installation
+At the moment installing extensions (called addons in the frontend) is only possible in the development setup.
+
+<!-- ## Backend - needs to be inserted-->
+
+## Frontend
+### Install (remote) an Addon
+Run `ember install <git-URL>`. Changes in your addon require `ember init`.
+
+### Remove an Addon
+Remove the addon from application's package.json. Then run `npm prune`.
+
+# Extension Development
+## Backend
 Since ExplorViz's backend is defined as a RESTful Web service utilizing the [Jersey framework](https://jersey.java.net/), data exchange is based on resources (e.g. [LandscapeResource](https://github.com/ExplorViz/explorviz-backend/blob/master/src/main/java/net/explorviz/resources/LandscapeResource.xtend)). Extensions may consist of multiple computations, classes etc., but in the end they transport and receive data via one or more resources.
 
-## Development
+### Development
 Follow the instructions in the provided [Dummy Extension](https://github.com/ExplorViz/explorviz-backend-extension-dummy).
 
-### Accessing the data model
+#### Accessing the data model
 In order to access the data model in an extension, please use the provided [API](https://github.com/ExplorViz/explorviz-backend/blob/popups-30/src/main/java/net/explorviz/api/ExtensionAPI.java) and its included [Interface](https://github.com/ExplorViz/explorviz-backend/blob/popups-30/src/main/java/net/explorviz/api/ExtensionAPIImpl.java), which is documented [here](https://explorviz.github.io/explorviz-backend/net/explorviz/api/ExtensionAPIImpl.html).
 
-# Frontend
+## Frontend
 In order to create an extension (or addon in ember space) run `ember addon <addon-name>`. The main direcotry of your addon is the subdirectory **addon/**. Everything that you generate (routes, templates, components,..) will be put in the **addon/** folder and finally exported in **app/** automatically, thus it will be merged with the application's namespace. Normally, you do not have to change anything in **app/**.
 For more information about developing an Ember addons visit [EmberCLI-Extending](https://ember-cli.com/extending/#developing-addons-and-blueprints).
 
-## Development Hints
+### Development Hints
 
-### Setup
+#### Setup
 After generating your Ember addon make sure that `ember-cli-htmlbars` in the file *package.json* is an entry of **dependencies** and not **devDependencies**.
 
 ### Connecting to core
@@ -68,7 +100,7 @@ export default BaseRoute.extend({
 
 The *resetRoute* is called whenever users click on the navbar entry of the route. It does *not* cleanup anything on its own, you have to define the cleanup code first. Have a look at `resetView` in the [visualization route](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/routes/visualization.js), the [corresponding controller](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/controllers/visualization.js) and the [visualization route template](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/templates/visualization.hbs) for starters.
 
-### Authentication
+#### Authentication
 
 Pass _AuthenticatedRouteMixin_ to every route you add. This way users have to login in order to access your route. Base on the example above, it should look like this: 
 ```javascript
@@ -88,7 +120,7 @@ export default BaseRoute.extend(AuthenticatedRouteMixin, {
 });
 ```
 
-### How to use CSS
+#### How to use CSS
 
 Create a file called `style.css` in your addon's *vendor* folder. Then, open the addon's *index.js* file and apply necessary changes based on the following code segment
 
@@ -104,7 +136,7 @@ module.exports = {
 };
 ```
 
-### Render a landscape or application
+#### Render a landscape or application
 You can use the ready-made landscape and application visualizations in your extension.
 This is useful, if you for example create custom landscapes or applications and simply want to use the existing rendering.
 Add the following in your extension's route template, where `yourCustomLandscape` is your landscape (see [Visualization route template](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/templates/visualization.hbs) and the corresponding [route's controller](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/controllers/visualization.js)). Note the variable binding:
@@ -194,7 +226,7 @@ export default MyRoute.extend({
 });
 ```
 
-## Working locally
+### Working locally
 If you want to test your addon against the application without installing it all the time, use `npm link` to link your addon to the application locally. Enter the following commands in your CLI (you might need to use sudo):
 
 1. `npm link` in the addons root folder
@@ -219,9 +251,3 @@ module.exports = {
   }
 };
 ```
-
-## Install (remote) Addon
-Run `ember install <git-URL>`. Changes in your addon require `ember init`.
-
-## Remove Addon
-Remove the addon from application's package.json. Then run `npm prune`.
