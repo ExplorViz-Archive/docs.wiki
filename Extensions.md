@@ -12,7 +12,7 @@ Virtual Reality Mode | [:construction:](https://github.com/ExplorViz/explorviz-b
 
 Extension Name | Backend Extension Status  | Frontend Extension Status
 :---  | :---: | :---:
-ColorPicker    | - | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
+ColorPicker    | - | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
 Version Comparison | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
 Architecture Conformance Checking | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
 Model Editor | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
