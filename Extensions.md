@@ -1,15 +1,14 @@
+<!-- complete emoji overview: https://github.com/liguoqinjim/github_emoji/tree/master/github_all -->
 # Extension Overview
 The extensions are currently being refactored or (re-)engineered in order to be compatible with the upcoming stable version 1.3.1.
 
-<!-- complete emoji overview: https://github.com/liguoqinjim/github_emoji/tree/master/github_all -->
-
-## available in Q2 2019
+## Available in Q2 2019
 Extension Name | Backend Extension Status | Frontend Extension Status 
 :---  | :---: | :---:
 Virtual Reality Mode | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-vr) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-vr)
 ColorPicker    | - | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
 
-## available in Q4 2019 (planned)
+## Available in Q4 2019 (planned)
 
 Extension Name | Backend Extension Status  | Frontend Extension Status
 :---  | :---: | :---:
