@@ -57,7 +57,7 @@ Your addon is then reachable via a single navbar entry.
 It should look like this:
 
 ```javascript
-//your-addon-name/addon/instance-initializers/
+//your-addon-name/addon/instance-initializers/myinitializer.js
 import Router from "explorviz-frontend/router";
 
 export function initialize(appInstance) {
