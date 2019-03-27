@@ -1,5 +1,5 @@
 # Extension Overview
-The extensions are currently under development in order to be used with the next stable version 1.3.1.
+The extensions are currently being refactored or (re-)engineered in order to be compatible with the upcoming stable version 1.3.1.
 
 <!-- complete emoji overview: https://github.com/liguoqinjim/github_emoji/tree/master/github_all -->
 
