@@ -142,7 +142,7 @@ This is useful, if you for example create custom landscapes or applications and 
 Add the following in your extension's route template, where `yourCustomLandscape` is your landscape (see [Visualization route template](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/templates/visualization.hbs) and the corresponding [route's controller](https://github.com/ExplorViz/explorviz-frontend/blob/master/app/controllers/visualization.js)). Note the variable binding:
 
 ```javascript
-//your-addon-name/addon/templates/myroute.js
+//your-addon-name/addon/templates/myroute.hbs
 {{visualization/rendering/landscape-rendering latestLandscape=yourCustomLandscape}}
 ```
 
@@ -193,7 +193,7 @@ export default MyRoute.extend({
 });
 ```
 ```javascript
-//your-addon-name/addon/templates/myroute.js
+//your-addon-name/addon/templates/myroute.hbs
 {{visualization/rendering/landscape-rendering latestLandscape=yourCustomLandscape interaction=landscapeInteraction}}
 ```
 
