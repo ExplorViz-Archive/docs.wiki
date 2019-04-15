@@ -54,16 +54,16 @@ More details can be seen [here](https://github.com/guard/listen/wiki/Increasing-
 # Show all (exited / running) ExplorViz containers
 docker ps -a -f name=explorviz*
 
-# Delete all containers
+# Delete all (ATTENTION) containers
 docker rm $(docker ps -a -q)
 
 # Delete all ExplorViz images
 docker rmi -f $(docker images "explorviz/*" -q)
 
-# Delete all images
+# Delete all (ATTENTION) images
 docker rmi $(docker images -q)
 
-# Delete all volumes
+# Delete all (ATTENTION) volumes
 docker volume prune -f
 ```
 
