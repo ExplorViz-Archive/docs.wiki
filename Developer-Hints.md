@@ -46,6 +46,9 @@ More details can be seen [here](https://github.com/guard/listen/wiki/Increasing-
 * `$ git push origin sourceBranch`
 * `$ git push origin newBranch`
 
+## Remove cached remote branches which were deleted on origin
+`git fetch --prune`
+
 # Docker
 ## Remove all containers, images, and volumes
 
