@@ -1,24 +1,29 @@
 # Backend
+
+## Software Stack
+The following image shows the realized software services of ExplorViz with their most important employed framework and libraries.
+[![](https://github.com/ExplorViz/docs/blob/master/images/software-stack.pdf)](https://github.com/ExplorViz/docs/blob/master/images/software-stack.pdf)
+
 ## Landscape Service Data Model
 This UML classdiagram illustrates the employed data model for handling and storing reconstructed software landscapes.
 All classes extend the basic class "BaseEntity". 
 
 Please note: Communication (Application- or ClazzCommunication) is always outgoing within our data model.
 
-### Upcoming Version 1.3.1
+### Version 2.0.0
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_Landscape_1.3.1.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_Landscape_1.3.1.pdf)
 
 ### Version 1.3.0 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_1.3.0.pdf)
 
 ## User Service Data Model
-### Upcoming Version 1.3.1
+### Upcoming Version 2.0.0
 This UML classdiagram illustrates the employed data model for handling and storing users.
 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_User_1.3.1.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_User_1.3.1.pdf)
 
 ## Discovery Service Data Model
-### Upcoming Version 1.3.1
+### Upcoming Version 2.0.0
 This UML classdiagram illustrates the employed data model for handling the discovery process.
 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_Discovery_1.3.1.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_Discovery_1.3.1.pdf)
