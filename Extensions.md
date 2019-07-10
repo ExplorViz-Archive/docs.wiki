@@ -1,20 +1,26 @@
 <!-- complete emoji overview: https://github.com/liguoqinjim/github_emoji/tree/master/github_all -->
 # Extension Overview
-The extensions are currently being refactored or (re-)engineered in order to be compatible with the upcoming stable version 1.3.1.
+The extensions are currently being refactored or (re-)engineered in order to be compatible with the latest stable version 1.4.0.
 
-## Available in Q2 2019
-Extension Name | Backend Extension Status | Frontend Extension Status 
-:---  | :---: | :---:
-Virtual Reality Mode | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-vr) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-vr)
-ColorPicker    | - | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
+Status | Description
+:---  | :--- |
+:heavy_check_mark: | working
+:construction: |  is (re-)engineered at the moment
+:x: | needs to be (re-)engineered
+
+## Available
+Extension Name | Description | Backend Extension Status | Frontend Extension Status 
+:---  | :--- |:---: | :---:
+Virtual Reality Mode | A VR visualization mode for a more immersive comprehension process |  [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-vr) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-vr)
+ColorPicker | Ability to use a visually impaired colorization and definable color palettes for visualization | - | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
 
 ## Available in Q4 2019 (planned)
-
-Extension Name | Backend Extension Status  | Frontend Extension Status
-:---  | :---: | :---:
-Version Comparison | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
-Architecture Conformance Checking | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
-Model Editor | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
+Extension Name | Description | Backend Extension Status  | Frontend Extension Status
+:---  | :---  | :---: | :---:
+Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-tutorial) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-tutorial) 
+Version Comparison | Offers a visual comparison between two selected versions of a software landscape | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
+Architecture Conformance Checking | Offers a visual comparison between two versions of an monitored application | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
+Model Editor| Provides a WYSIWYG editor for creating software landscapes and included applications | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
 
 # Extension Installation
 At the moment installing extensions (called addons in the frontend) is only possible in the development setup.
