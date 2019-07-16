@@ -3,7 +3,7 @@
 ## Current Architecture and Software Stack
 The following image shows the realized software services of ExplorViz with their most important employed framework and libraries.
 
-[![](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.svg)](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.pdf)
+[![](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.png)](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.pdf)
 
 ## Landscape Service Data Model
 This UML classdiagram illustrates the employed data model for handling and storing reconstructed software landscapes.
