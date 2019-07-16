@@ -1,6 +1,6 @@
 # Backend
 
-## Software Stack
+## Current Architecture and Software Stack
 The following image shows the realized software services of ExplorViz with their most important employed framework and libraries.
 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.svg)](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.pdf)
