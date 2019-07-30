@@ -12,12 +12,12 @@ Status | Description
 Extension Name | Description | Backend Extension Status | Frontend Extension Status 
 :---  | :--- |:---: | :---:
 Virtual Reality Mode | A VR visualization mode for a more immersive comprehension process |  [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-vr) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-vr)
-ColorPicker | Ability to use a visually impaired colorization and definable color palettes for visualization | - | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
+ColorPicker | Ability to use a visually impaired colorization and definable color palettes for visualization | no extension| [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
+Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-tutorial) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-tutorial) 
 
 ## Available in Q4 2019 (planned)
 Extension Name | Description | Backend Extension Status  | Frontend Extension Status
 :---  | :---  | :---: | :---:
-Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-tutorial) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-tutorial) 
 Version Comparison | Offers a visual comparison between two selected versions of a software landscape | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
 Architecture Conformance Checking | Offers a visual comparison between two versions of an monitored application | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
 Model Editor| Provides a WYSIWYG editor for creating software landscapes and included applications | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
