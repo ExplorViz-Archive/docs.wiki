@@ -7,6 +7,8 @@ Currently, we are working on two branches for the [backend](https://github.com/E
 
 Additionally, we work with feature-based issues and related feature-branches, which are merged into the `dev-1` branch via a pull request.
 
+# Icons
+For icons in menus we employ [Octicons](https://octicons.github.com).
 
 # Ember.js and Node.js
 ## Introduction
