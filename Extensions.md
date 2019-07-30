@@ -19,8 +19,9 @@ Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | [
 Extension Name | Description | Backend Extension Status  | Frontend Extension Status
 :---  | :---  | :---: | :---:
 Version Comparison | Offers a visual comparison between two selected versions of a software landscape | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
-Architecture Conformance Checking | Offers a visual comparison between two versions of an monitored application | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
+Architecture Conformance Checking | Allows a visual comparison between two versions of an monitored application | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
 Model Editor| Provides a WYSIWYG editor for creating software landscapes and included applications | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
+Dashboard| Adds a (performance) dashboard for monitored software landscapes and applications | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-dashboard) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-dashboard)
 
 # Extension Installation
 At the moment installing extensions (called addons in the frontend) is only possible in the development setup.
