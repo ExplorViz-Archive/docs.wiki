@@ -19,6 +19,9 @@ Therefore, this wiki entry is supposed to gather common problems and workarounds
 ### Do not use Ember's function prototype extensions
 https://github.com/ember-cli/eslint-plugin-ember/blob/master/docs/rules/no-function-prototype-extensions.md
 
+### Escaping html in string
+Using triple-staches `{{{string}}}` in templates escapes html and allows to use emphasis in text when rendered .
+
 ### File watch limit is exhausted
 If you encounter an error such as 
 ```
