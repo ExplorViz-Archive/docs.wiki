@@ -16,6 +16,9 @@ During development, you will probably encounter different issues with Ember.js o
 
 Therefore, this wiki entry is supposed to gather common problems and workarounds. We encourage you to add unknown problems to the list.
 
+### Do not use Ember's function prototype extensions
+https://github.com/ember-cli/eslint-plugin-ember/blob/master/docs/rules/no-function-prototype-extensions.md
+
 ### File watch limit is exhausted
 If you encounter an error such as 
 ```
