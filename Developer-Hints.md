@@ -13,6 +13,8 @@ For icons in menus we employ [Octicons](https://octicons.github.com).
 ## Time-related Data and Time Units
 All time-related communication data (e.g., Traces and communication between classes) is stored and processed as `nanoseconds` (devlivered by the monitoring framework [Kieker](http://kieker-monitoring.net) in ExplorViz. Thus, the default time unit is `nanoseconds` Other representations need to format this data.
 
+The timestamps of landscapes are an exception as they are stored as 'milliseconds'.
+
 # Ember.js and Node.js
 ## Introduction
 During development, you will probably encounter different issues with Ember.js or Node.js. These will ultimately suspend your development.
