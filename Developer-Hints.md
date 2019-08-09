@@ -7,8 +7,11 @@ Currently, we are working on two branches for the [backend](https://github.com/E
 
 Additionally, we work with feature-based issues and related feature-branches, which are merged into the `dev-1` branch via a pull request.
 
-# Icons
+## Icons
 For icons in menus we employ [Octicons](https://octicons.github.com).
+
+## Time-related Data and Time Units
+All time-related data is stored and processed as `nanoseconds` (devlivered by the monuitoring framework [Kieker](http://kieker-monitoring.net) in ExplorViz. Thus, the default time unit is `nanoseconds` Other representations need to format this data. 
 
 # Ember.js and Node.js
 ## Introduction
