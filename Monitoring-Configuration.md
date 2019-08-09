@@ -4,7 +4,7 @@ At the moment, we are only supporting to monitor Java applications. Other langua
 ## Version 1.3.0 and later (latest version)
 ### Monitoring Setup
 
-1. Download the [monitoring example configuration](https://github.com/ExplorViz/explorviz-monitoring/archive/master.zip) ([related Repo](https://github.com/ExplorViz/explorviz-monitoring)).
+1. Download the [monitoring example configuration](https://github.com/ExplorViz/sampleApplication/archive/master.zip) ([related Repo](https://github.com/ExplorViz/sampleApplication)).
 
 2. Currently the following Kieker aspects are configured:
 - *aspectj.operationExecution.FullInstrumentationNoGetterAndSetter (Java application calls)*
