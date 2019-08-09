@@ -4,6 +4,11 @@ The following figure shows the architecture of ExplorViz containing realized sof
 
 [![](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.png)](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.pdf)
 
+# Time-related Data and Time Units
+All time-related communication data (e.g., Traces and communication between classes) is stored and processed as `nanoseconds` (devlivered by the monitoring framework [Kieker](http://kieker-monitoring.net) in ExplorViz. Thus, the default time unit is `nanoseconds` Other representations need to format this data.
+
+The timestamps of landscapes are an exception as they are stored as `milliseconds`.
+
 # Backend
 ## Landscape Service Data Model
 This UML classdiagram illustrates the employed data model for handling and storing reconstructed software landscapes.
