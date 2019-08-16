@@ -1,6 +1,6 @@
 <!-- complete emoji overview: https://github.com/liguoqinjim/github_emoji/tree/master/github_all -->
 # Extension Overview
-The extensions are currently being refactored or (re-)engineered in order to be compatible with the [latest stable version](https://github.com/ExplorViz/docs/wiki/Quick-Start-Guide-for-Users#version-130-and-later-latest-version) (Version 1.4.0).
+The extensions are currently being refactored or (re-)engineered in order to be compatible with the [latest development version](https://github.com/ExplorViz/docs/wiki/Quick-Start-Guide-for-Users#version-130-and-later-latest-version) (Version 1.4.0).
 
 Status | Description
 :---  | :--- |
