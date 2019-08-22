@@ -83,8 +83,11 @@ docker volume prune -f
 2. Start the tool
 3. Change host settings if necessary, e.g., port `27018` for landscape DB
 4. Hit `Connect` and inspect the MongoDB instance and its saved documents
-# Native Classes
 
+# TypeScript
+A good `Getting Started` can be found [here](https://www.logicbig.com/tutorials/misc/typescript/getting-started.html).
+
+## Native Classes
 When creating a new Ember class, it looks like the following (in this case a service)
 
 ```
