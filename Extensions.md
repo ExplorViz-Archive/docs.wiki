@@ -13,12 +13,12 @@ Extension Name | Description | Backend Extension Status | Frontend Extension Sta
 :---  | :--- |:---: | :---:
 Virtual Reality Mode | A VR visualization mode for a more immersive comprehension process |  [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-vr) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-vr)
 ColorPicker | Ability to use a visually impaired colorization and definable color palettes for visualization | no extension| [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
-Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-tutorial) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-tutorial) 
+Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-tutorial) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-tutorial)
+Dashboard| Adds a (performance) dashboard for monitored software landscapes and applications | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-dashboard) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-dashboard)
 
 ## Available in Q4 2019 (planned)
 Extension Name | Description | Backend Extension Status  | Frontend Extension Status
 :---  | :---  | :---: | :---:
-Dashboard| Adds a (performance) dashboard for monitored software landscapes and applications | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-dashboard) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-dashboard)
 Version Comparison | Offers a visual comparison between two selected versions of a software landscapes and applications | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
 Architecture Conformance Checking | Allows a visual comparison between a modelled software landscape and a monitored one| [:x:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
 Model Editor| Provides a WYSIWYG editor for creating software landscapes and included applications | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
