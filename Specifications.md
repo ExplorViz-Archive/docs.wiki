@@ -1,8 +1,12 @@
 # Overview
-## Current Architecture and Software Stack (Version 1.4.0 and later)
+## Architecture and Software Stack
 The following figure shows the architecture of ExplorViz containing realized software services with their most important employed framework and libraries.
 
+### Version 1.4.1 and later
 [![](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.png)](https://github.com/ExplorViz/Docs/blob/master/images/software-stack.pdf)
+
+### Version 1.4.0
+[![](https://github.com/ExplorViz/Docs/blob/master/images/software-stack-1.4.0.png)](https://github.com/ExplorViz/Docs/blob/master/images/software-stack-1.4.0.pdf)
 
 # Time-related Data and Time Units
 All time-related communication data (e.g., Traces and communication between classes) is stored and processed as `nanoseconds` (devlivered by the monitoring framework [Kieker](http://kieker-monitoring.net)) in ExplorViz. Thus, the default time unit is `nanoseconds` Other representations need to format this data.
