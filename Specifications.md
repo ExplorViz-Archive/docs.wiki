@@ -16,7 +16,7 @@ All classes extend the basic class "BaseEntity".
 
 Please note: Communication (Application- or ClazzCommunication) is always outgoing within our data model.
 
-### Version 1.4.0
+### Version 1.4.0 and later
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_Landscape_1.4.0.svg)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/Data_Model_Backend_Landscape_1.4.0.pdf)
 
 ### Version 1.3.0 
