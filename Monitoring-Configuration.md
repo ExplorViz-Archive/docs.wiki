@@ -1,5 +1,5 @@
 The monitoring data is gathered by the [Kieker](http://kieker-monitoring.net) monitoring component.
-At the moment, we are only supporting to monitor Java applications. Other languages will appear shortly.
+At the moment, we are only support monitoring Java applications. Other languages will appear shortly.
 
 ## Version 1.3.0 and later (latest version)
 ### Monitoring Setup
