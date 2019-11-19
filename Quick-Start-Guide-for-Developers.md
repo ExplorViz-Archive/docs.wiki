@@ -12,7 +12,7 @@
 2. Download the [Eclipse IDE for Java and DSL Developers](http://www.eclipse.org/downloads/) and JDK 8.
 3. Extract and start the IDE.
 4. Install the latest [Google Webkit Toolkit Eclipse Plugin](https://developers.google.com/eclipse/docs/download).
-5. Download the four projects [Common](https://build.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive/common), [Analysis](https://build.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive/analysis), [Monitoring](https://build.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive/monitoring), and [ExplorViz (Server)](https://github.com/ExplorViz/ExplorViz).
+5. Download the four projects [Common](https://git.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive/common), [Analysis](https://git.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive/analysis), [Monitoring](https://git.se.informatik.uni-kiel.de/ExplorViz/explorviz-github-archive/monitoring), and [ExplorViz (Server)](https://github.com/ExplorViz/ExplorViz).
 6. Import the four projects into the previously downloaded Eclipse IDE.
 7. Start the Server component by clicking `ExplorViz Server` in the run menu.
 8. Start your Chrome Browser and navigate to `http://localhost:8888`.
