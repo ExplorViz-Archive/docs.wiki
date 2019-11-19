@@ -25,7 +25,7 @@ The timestamps of landscapes are an exception as they are stored as `millisecond
 # Backend
 ## Landscape Service Data Model
 This UML classdiagram illustrates the employed data model for handling and storing reconstructed software landscapes.
-All classes extend the basic class "BaseEntity". 
+All classes extend the basic class "BaseEntity" (since version 1.2.0) 
 
 Please note: Communication (Application- or ClazzCommunication) is always outgoing within our data model.
 
