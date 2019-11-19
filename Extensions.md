@@ -16,7 +16,7 @@ ColorPicker | Ability to use a visually impaired colorization and definable colo
 Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-tutorial) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-tutorial)
 Dashboard| Adds a (performance) dashboard for monitored software landscapes and applications | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-dashboard) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-dashboard)
 
-## Available in Q4 2019 (planned)
+## Planned
 Extension Name | Description | Backend Extension Status  | Frontend Extension Status
 :---  | :---  | :---: | :---:
 Version Comparison | Offers a visual comparison between two selected versions of a software landscapes and applications | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
