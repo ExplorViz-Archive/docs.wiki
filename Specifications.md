@@ -2,7 +2,7 @@
 ## Architecture and Software Stack
 The following figure shows the architecture of ExplorViz containing realized software services with their most important employed framework and libraries.
 
-### Version 1.4.1 and later
+### Version 1.4.1 and later (latest)
 [![](https://github.com/ExplorViz/Docs/blob/master/images/concepts/software-stack.png)](https://github.com/ExplorViz/Docs/blob/master/images/concepts/software-stack.pdf)
 
 ### Version 1.4.0
