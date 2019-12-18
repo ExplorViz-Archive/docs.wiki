@@ -1,6 +1,6 @@
 <!-- complete emoji overview: https://github.com/liguoqinjim/github_emoji/tree/master/github_all -->
 # Extension Overview
-The extensions are currently being refactored or (re-)engineered in order to be compatible with the [latest stable version](https://github.com/ExplorViz/docs/wiki/Quick-Start-Guide-for-Users#version-130-and-later-latest-version) (currently Version 1.4.0).
+The extensions are currently being refactored or (re-)engineered in order to be compatible with a noted stable version of ExplorViz.
 
 Status | Description
 :---  | :--- |
@@ -9,12 +9,12 @@ Status | Description
 :x: | needs to be (re-)engineered
 
 ## Available
-Extension Name | Description | Backend Extension Status | Frontend Extension Status 
-:---  | :--- |:---: | :---:
-Virtual Reality Mode | A VR visualization mode for a more immersive comprehension process |  [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-vr) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-vr)
-ColorPicker | Ability to use a visually impaired colorization and definable color palettes for visualization | no extension| [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker)
-Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-tutorial) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-tutorial)
-Dashboard| Adds a (performance) dashboard for monitored software landscapes and applications | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-dashboard) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-dashboard)
+Extension Name | Description | Latest Version | Backend Extension Status | Frontend Extension Status | Working with ExplorViz Version 
+:---  | :--- | :--- | :---: | :---: | :---:
+Virtual Reality Mode | A VR visualization mode for a more immersive comprehension process | 1.5.0 | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-vr) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-vr) | [1.5.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.5.0)
+ColorPicker | Ability to use a visually impaired colorization and definable color palettes for visualization | 1.5.0 | no extension| [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker) | [1.5.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.5.0)
+Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | 1.4.0 | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-tutorial) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-tutorial) | [1.4.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.4.0)
+Dashboard | Adds a (performance) dashboard for monitored software landscapes and applications | 1.4.0 | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-dashboard) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-dashboard) | [1.4.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.4.0)
 
 ## Planned
 Extension Name | Description | Backend Extension Status  | Frontend Extension Status
