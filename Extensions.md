@@ -30,7 +30,8 @@ At the moment installing extensions (called addons in the frontend) is only poss
 
 ## Frontend
 ### Install (remote) an Addon
-Run `ember install <git-URL>`. Changes in your addon require `ember init`.
+Run `npm install <git-URL>`or `ember install <git-URL>`. Changes in your addon require `ember init`.
+If you want to install a specific version of an extension, add a git tag at the end of the url, e.g. `npm install https://github.com/ExplorViz/explorviz-frontend-extension-vr.git#1.5.0`.
 
 ### Remove an Addon
 Remove the addon from application's package.json. Then run `npm prune`.
