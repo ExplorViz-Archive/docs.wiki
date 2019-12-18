@@ -60,6 +60,9 @@ More details can be seen [here](https://github.com/guard/listen/wiki/Increasing-
 ## Remove cached remote branches which were deleted on origin
 `git fetch --prune`
 
+## Add specific commit to existing git tag
+[Link](https://gist.github.com/danielestevez/2044589)
+
 # Docker
 ## Remove all containers, images, and volumes
 
