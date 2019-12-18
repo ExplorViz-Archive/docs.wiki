@@ -5,7 +5,7 @@ The extensions are currently being refactored or (re-)engineered in order to be 
 Status | Description
 :---  | :--- |
 :heavy_check_mark: | working
-:construction: |  is (re-)engineered at the moment
+:construction: | is (re-)engineered at the moment
 :x: | needs to be (re-)engineered
 
 ## Available
