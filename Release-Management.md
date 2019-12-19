@@ -24,7 +24,7 @@ Creating releases, artifact, and Dockerhub images is explained in the following.
 4. `docker build -t explorviz-frontend .`
 5. `docker tag explorviz-frontend:latest explorviz/explorviz-frontend:1.5.0`
 7. `docker push explorviz/explorviz-frontend`
-8. `docker pull explorviz/explorviz-frontend:latest
+8. `docker pull explorviz/explorviz-frontend:latest`
 9. `docker tag explorviz/explorviz-frontend:latest explorviz/explorviz-frontend:1.5.0`
 10. `docker push explorviz/explorviz-frontend`
 
@@ -38,5 +38,7 @@ Creating releases, artifact, and Dockerhub images is explained in the following.
 1. `cd explorviz-backend-$DIRECTORY`
 2. `docker build -t explorviz-backend-$DIRECTORY .`
 3. `docker tag explorviz-backend-$DIRECTORY:latest explorviz/explorviz-backend-$DIRECTORY:1.5.0`
-4. `docker tag explorviz/explorviz-backend-$DIRECTORY:latest explorviz/explorviz-backend-$DIRECTORY:1.5.0`
-5. `docker push explorviz/explorviz-backend-$DIRECTORY`
+4. `docker push explorviz/explorviz-backend-$DIRECTORY`
+5. `docker pull explorviz/explorviz-backend-$DIRECTORY`latest`
+6. `docker tag explorviz/explorviz-backend-$DIRECTORY:latest explorviz/explorviz-backend-$DIRECTORY:1.5.0`
+7. `docker push explorviz/explorviz-backend-$DIRECTORY`
