@@ -31,7 +31,7 @@ Creating releases, artifact, and Dockerhub images is explained in the following.
 2. `git checkout 1.5.0`
 3. `./gradlew assemble`
 
-#### 2.2.2 Build and push the docker image (needed for every subproject/directory)
+#### 2.2.2 Build and push the docker image (needed for every subdirectory (*-service))
 1. `cd explorviz-backend-$DIRECTORY`
 2. `docker build -t explorviz/explorviz-backend-$DIRECTORY .`
 3. `docker tag explorviz/explorviz-backend-$DIRECTORY:latest explorviz/explorviz-backend-$DIRECTORY:1.5.0`
