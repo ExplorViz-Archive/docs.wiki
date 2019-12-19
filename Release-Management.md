@@ -36,3 +36,6 @@ Creating releases, artifact, and Dockerhub images is explained in the following.
 2. `docker build -t explorviz/explorviz-backend-$DIRECTORY .`
 3. `docker tag explorviz/explorviz-backend-$DIRECTORY:latest explorviz/explorviz-backend-$DIRECTORY:1.5.0`
 4. `docker push explorviz/explorviz-backend-$DIRECTORY`
+
+## 3. Create new Docker-Compose Setup
+Create a new docker-compose file based on the new release-versions in [docker-configuration](https://github.com/ExplorViz/docker-configuration)
