@@ -34,5 +34,5 @@ Creating releases, artifact, and Dockerhub images is explained in the following.
 #### 2.2.2 Build and push the docker image (needed for every subproject/directory)
 1. `cd explorviz-backend-$DIRECTORY`
 2. `docker build -t explorviz-backend-$DIRECTORY .`
-3. `docker tag explorviz-backend-$DIRECTORY:1.5.0 explorviz/explorviz-backend-$DIRECTORY:latest`
+3. `docker tag explorviz/explorviz-backend-$DIRECTORY:1.5.0 explorviz/explorviz-backend-$DIRECTORY:latest`
 4. `docker push explorviz/explorviz-backend-$DIRECTORY`
