@@ -21,12 +21,9 @@ Creating releases, artifact, and Dockerhub images is explained in the following.
 1. `export DOCKER_PW=xxx`
 2. `export DOCKER_LOGIN=xxx`
 3. `echo "$DOCKER_PW" | docker login -u "$DOCKER_LOGIN" --password-stdin`
-4. `docker build -t explorviz-frontend .`
-5. `docker tag explorviz-frontend:latest explorviz/explorviz-frontend:1.5.0`
+4. `docker build -t explorviz/explorviz-frontend .`
+5. `docker tag explorviz/explorviz-frontend:latest explorviz/explorviz-frontend:1.5.0`
 7. `docker push explorviz/explorviz-frontend`
-8. `docker pull explorviz/explorviz-frontend:latest`
-9. `docker tag explorviz/explorviz-frontend:latest explorviz/explorviz-frontend:1.5.0`
-10. `docker push explorviz/explorviz-frontend`
 
 ### 2.2 ExplorViz Backend
 #### 2.2.1 Building the artifacts
@@ -36,9 +33,6 @@ Creating releases, artifact, and Dockerhub images is explained in the following.
 
 #### 2.2.2 Build and push the docker image (needed for every subproject/directory)
 1. `cd explorviz-backend-$DIRECTORY`
-2. `docker build -t explorviz-backend-$DIRECTORY .`
-3. `docker tag explorviz-backend-$DIRECTORY:latest explorviz/explorviz-backend-$DIRECTORY:1.5.0`
+2. `docker build -t explorviz/explorviz-backend-$DIRECTORY .`
+3. `docker tag explorviz/explorviz-backend-$DIRECTORY:latest explorviz/explorviz-backend-$DIRECTORY:1.5.0`
 4. `docker push explorviz/explorviz-backend-$DIRECTORY`
-5. `docker pull explorviz/explorviz-backend-$DIRECTORY`latest`
-6. `docker tag explorviz/explorviz-backend-$DIRECTORY:latest explorviz/explorviz-backend-$DIRECTORY:1.5.0`
-7. `docker push explorviz/explorviz-backend-$DIRECTORY`
