@@ -22,18 +22,16 @@ Creating releases, artifact, and Dockerhub images is explained in the following.
 2. `export DOCKER_LOGIN=xxx`
 3. `echo "$DOCKER_PW" | docker login -u "$DOCKER_LOGIN" --password-stdin`
 4. `docker build -t explorviz-frontend .`
-5. `docker tag explorviz-frontend explorviz/explorviz-frontend:1.5.0`
 5. `docker tag explorviz/explorviz-frontend:1.5.0 explorviz/explorviz-frontend:latest`
-7. `docker push explorviz/explorviz-frontend`
+6. `docker push explorviz/explorviz-frontend`
 
 ### 2.2 ExplorViz Backend
-#### 2.2.1 Building the artifact
+#### 2.2.1 Building the artifacts
 1. `git clone git@github.com:ExplorViz/explorviz-backend.git`
 2. `git checkout 1.5.0`
 3. `./gradlew assemble
 
 #### 2.2.2 Build and push the docker image (needed for every subproject/directory)
 1. `docker build -t explorviz-backend-$DIRECTORY .`
-2. `docker tag explorviz-backend-$DIRECTORY explorviz/explorviz-backend-$DIRECTORY:1.5.0`
-3. `docker tag explorviz-backend-$DIRECTORY:1.5.0 explorviz/explorviz-backend-$DIRECTORY:latest`
-4. `docker push explorviz/explorviz-backend-$DIRECTORY`
+2. `docker tag explorviz-backend-$DIRECTORY:1.5.0 explorviz/explorviz-backend-$DIRECTORY:latest`
+3. `docker push explorviz/explorviz-backend-$DIRECTORY`
