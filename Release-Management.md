@@ -23,8 +23,10 @@ Creating releases, artifact, and Dockerhub images is explained in the following.
 3. `echo "$DOCKER_PW" | docker login -u "$DOCKER_LOGIN" --password-stdin`
 4. `docker build -t explorviz-frontend .`
 5. `docker tag explorviz-frontend:latest explorviz/explorviz-frontend:1.5.0`
-6. `docker tag explorviz/explorviz-frontend:latest explorviz/explorviz-frontend:1.5.0`
 7. `docker push explorviz/explorviz-frontend`
+8. `docker pull explorviz/explorviz-frontend:latest
+9. `docker tag explorviz/explorviz-frontend:latest explorviz/explorviz-frontend:1.5.0`
+10. `docker push explorviz/explorviz-frontend`
 
 ### 2.2 ExplorViz Backend
 #### 2.2.1 Building the artifacts
