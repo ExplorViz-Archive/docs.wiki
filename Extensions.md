@@ -19,7 +19,7 @@ Dashboard | Adds a (performance) dashboard for monitored software landscapes and
 ## Planned
 Extension Name | Description | Backend Extension Status  | Frontend Extension Status
 :---  | :---  | :---: | :---:
-Version Comparison | Offers a visual comparison between two selected versions of a software landscapes and applications | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:construction:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
+Version Comparison | Offers a visual comparison between two selected versions of a software landscapes and applications | [:construction:](https://github.com/ExplorViz/explorviz-backend-extension-comparison) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-comparison) 
 Architecture Conformance Checking | Allows a visual comparison between a modelled software landscape and a monitored one| [:x:](https://github.com/ExplorViz/explorviz-backend-extension-archconfcheck) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-archconfcheck)
 Model Editor| Provides a WYSIWYG editor for creating software landscapes and included applications | [:x:](https://github.com/ExplorViz/explorviz-backend-extension-modeleditor) | [:x:](https://github.com/ExplorViz/explorviz-frontend-extension-modeleditor)
 
