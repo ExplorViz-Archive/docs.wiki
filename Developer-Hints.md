@@ -80,8 +80,12 @@ docker rmi -f $(docker images "explorviz/*" -q)
 # Delete all (ATTENTION) images
 docker rmi $(docker images -q)
 
+# Delete all ExplorViz volumes
+docker volume rm $(docker volume ls -f "name=explorviz" -q)
+
 # Delete all (ATTENTION) volumes
 docker volume prune -f
+
 ```
 
 # MongoDB Compass
