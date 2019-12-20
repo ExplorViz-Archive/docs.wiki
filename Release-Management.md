@@ -1,6 +1,6 @@
 # Release Management
 This article describes the Release Management employed in our project.
-Creating releases, artifact, and Dockerhub images is explained in the following.
+Creating releases, artifacts, and docker images is explained in the following.
 
 `Note: The release version 1.5.0 is used as an example` 
 
