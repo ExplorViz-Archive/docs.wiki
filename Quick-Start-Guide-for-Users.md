@@ -1,6 +1,6 @@
 ## Version 1.3.0 and later
 1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
-2. Follow the instructions for a deployment via [Docker](https://github.com/ExplorViz/docker-configuration) and apply the `docker-compose-latest.yml` configuration.
+2. Follow the instructions for a deployment via [Docker](https://github.com/ExplorViz/docker-configuration) and apply a `docker-compose.yml` configuration for a specific version, e.g., 1.5.0.
 
 ### Start monitoring an application 
 - A fully instrumented sample Java application can be found [here](https://github.com/ExplorViz/docs/wiki/Monitoring-Configuration).
