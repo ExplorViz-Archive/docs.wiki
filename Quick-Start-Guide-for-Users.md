@@ -9,7 +9,7 @@
 ---
 
 ## Version 1.1.1 and earlier
-1. Download the [latest release](https://github.com/ExplorViz/ExplorViz/releases/latest).
+1. Download the ŕelated [release version](https://github.com/ExplorViz/ExplorViz/releases/latest).
 2. Put the `ROOT.war` into your application server (e.g., [Apache Tomcat](http://tomcat.apache.org)).
 3. Add the `explorviz-monitoring.jar` to your application's `lib` folder.
 4. Locally start your application with the additional parameter `-javaagent:lib/explorviz-monitoring.jar`.
