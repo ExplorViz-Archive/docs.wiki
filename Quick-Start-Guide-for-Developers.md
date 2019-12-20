@@ -1,4 +1,4 @@
-## Version 1.3.0 and later (latest version)
+## Version 1.3.0 and later
 1. Install the latest [Chrome](https://www.google.de/chrome/index.html) or [Firefox](https://www.mozilla.org/de/firefox/new/) browser.
 2. Install and configure the [backend](https://github.com/ExplorViz/explorviz-backend) and [frontend](https://github.com/ExplorViz/explorviz-frontend).
 3. Take a look at [Developer Hints](https://github.com/ExplorViz/Docs/wiki/Developer-Hints).
