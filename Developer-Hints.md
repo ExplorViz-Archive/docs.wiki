@@ -35,6 +35,8 @@ sudo sysctl -p
 ```
 More details can be seen [here](https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers#the-technical-details).
 
+# three.js
+- [Migration Guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide)
 
 # Git
 ## Create a branch in Git from another branch and merge back
