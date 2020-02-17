@@ -91,7 +91,7 @@ docker volume prune -f
 ```
 
 # MongoDB Compass
-1. Download and install the MongoDB GUI Interface for [macOS](https://downloads.mongodb.com/compass/mongodb-compass-1.20.0-darwin-x64.dmg), [Windows](https://downloads.mongodb.com/compass/mongodb-compass-1.20.0-win32-x64.msi), or [Linux](https://downloads.mongodb.com/compass/mongodb-compass_1.20.0_amd64.deb)
+1. Download and install the MongoDB GUI Interface for [macOS](https://downloads.mongodb.com/compass/mongodb-compass-1.20.5-darwin-x64.dmg), [Windows](https://downloads.mongodb.com/compass/mongodb-compass-1.20.5-win32-x64.msi), or [Linux](https://downloads.mongodb.com/compass/mongodb-compass_1.20.5_amd64.deb)
 2. Start the tool
 3. Change host settings if necessary, e.g., port `27018` for landscape DB
 4. Hit `Connect` and inspect the MongoDB instance and its saved documents
