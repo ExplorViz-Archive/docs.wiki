@@ -9,10 +9,10 @@ Status | Description
 :x: | needs to be (re-)engineered
 
 ## Available
-Extension Name | Description | Backend Extension Status | Frontend Extension Status | Working with ExplorViz Version 
-:---  | :--- | :---: | :---: | :---:
-[Virtual Reality Mode - Version 2.0](https://github.com/ExplorViz/explorviz-frontend-extension-vr/releases/tag/2.0) | A VR visualization multi-user mode for a more immersive, collaborative comprehension process | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-vr/tree/2.0) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-vr/tree/2.0) | [1.5.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.5.0)
-[ColorPicker - Version 1.50](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker/releases/tag/1.5.0) | Ability to use a visually impaired colorization and definable color palettes for visualization | no extension| [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker) | [1.5.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.5.0)
+Extension Name | Version | Description | Backend Extension Status | Frontend Extension Status | Working with ExplorViz Version 
+:---  | :--- | :--- | :---: | :---: | :---:
+[Virtual Reality Mode](https://github.com/ExplorViz/explorviz-frontend-extension-vr/releases/tag/2.0) | 2.0 | A VR visualization multi-user mode for a more immersive, collaborative comprehension process | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-vr/tree/2.0) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-vr/tree/2.0) | [1.5.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.5.0)
+[ColorPicker](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker/releases/tag/1.5.0) | 1.5.0 | Ability to use a visually impaired colorization and definable color palettes for visualization | no extension| [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-colorpicker) | [1.5.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.5.0)
 Tutorial Mode | Allows to design, build, and execute user-oriented tutorials | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-tutorial) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-tutorial) | [1.4.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.4.0)
 Dashboard | Adds a (performance) dashboard for monitored software landscapes and applications | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-backend-extension-dashboard) | [:heavy_check_mark:](https://github.com/ExplorViz/explorviz-frontend-extension-dashboard) | [1.4.0](https://github.com/ExplorViz/explorviz-backend/releases/tag/1.4.0)
 
