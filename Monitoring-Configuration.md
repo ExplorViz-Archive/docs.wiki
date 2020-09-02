@@ -20,6 +20,9 @@ At the moment, we are only support monitoring Java applications. Other languages
 
 The monitoring script is running until termination.
 
+First, the monitored application needs to be set within the script, e.g. `-jar myApp.jar`.
+Afterwards, the Kieker configuration has to be configured according to the following options.
+
 ### Configuration Options
 #### Monitoring scope
 Path: `META-INF/aop.{...}.xml`
